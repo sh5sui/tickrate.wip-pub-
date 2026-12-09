@@ -1,5 +1,1336 @@
---!nocheck
---!nolint
--- RealObfuscator [1405cd3cac7ae673] | https://github.com/linkoro57/RealObfuscator
-do local _=[=[ 	 	  	  	  				 	    	  	   		  	 	 			 	  		 	       			   									 		 				  	 			 				  	   	 				 	 	 				   		 		  			 						 	   	 	  	  	 	 	  	]=]end;
-local p974MU9NW7M=(function()local H8v6JOXi,zYNyWTqesNC1D,a41hs7kvcHE,EaxFKdjEG1cqHj,YJAwm9hC8oM,V1b5eSWg,aVh3igRCI,CjtKQqvnZJv4z=string.byte,string.char,table.concat,bit32.bxor,error,bit32.lshift,bit32.rshift,bit32.band local Z36CTiIMBCyx={[6189587]={'m\1396%\195^\28.@\178:<\230=\145\1546\25\vE@9\134$\196ae$\160\162=\133%N\164\248\22\28\186\189[',1247830460,975144086,2777246619,224240105},[11439199]={' P\198\161a\2\181',355859522,2239314179,163345491,1142329440},[115736E2]={'\144\24V\v\254\206\255\155\248\246\245f\235\165\1289\187\156P\158z\176\2089\245\176`q-\188\178\163):M\v\158\220\196i\194\154W\205\190\198}\0203\130C\138\233M\137\5\137<\147\169\222R\169\162T\28A%_\151\211H,i\190\235\162\165rbB\179\1\217c',2970497763,3594589561,1958133991,812424533},[4667236]={'\5\216\241+\14\132\243\17',2572069828,3317281942,213936458,1937501459},[1123712]={'',2562188336,3885082267,3293683717,0},[13925616]={'\v*\23\239X\2',1885959769,2084053738,910518764,391496904},[2337027]={'&%\149BC',3025501105,2824976083,737897229,96697447},[7797289]={'%\178\239\232',1290169258,270538157,3094684997,7241045},[6139253]={'\173\229\25q',4048648610,3406895365,1628212470,75690535},[460697]={';\206\221\132\212\163g\226G',1309026231,2795248488,648299846,177123295},[11025144]={'\128L\151\221\238&\184\180\138\223\173\22\0225g\252\15G\203\219\132\148\179\246\t\nc\175\6\231&\213\158\209\1339\229oDnR\205\162}\221\155\215\193\209<\22$Mi\1484\187\218cT\165o\191\127J\22\r(~\0->\234[\218',3560937205,1093097902,1476001639,866456122},[12366204]={'?\24\241\253\172F\238\138\146\128>\184J\221\23\170',562847326,315646804,1020776384,393141806},[3874381]={'\236\149{\175\182\205\214R\253\167)Z\243\176\143\22.l\143\197\162',1686660349,2486383504,700641144,800115956},[5571986]={'b\133\242\150W',2469985669,3004287325,1344605426,310520647},[15592164]={'Q',154691276,3667886503,3035278003,32},[4622007]={'\2490\207\b\251\210\188OH\148c\227',1367944550,3301117137,1255792935,152344601},[14662553]={'\16\130>\167\144,h\179:\238\254o\253\229\219\b',2089705453,1810501675,3446894036,304046926},[15348522]={'\251\177\232\255\139\26',598129471,2252825518,2244598667,2112164278},[4859775]={'/\164)\24\251\224',753652331,25149418E2,4279547472,1871926090},[7224470]={')K\183z\234\213\254\148',46505643,3045728328,2945241079,1426228302},[1378722]={',/\237|N\217\212\165X1\198\22\2d\185u\28B',64241733,1679679208,1446631062,453367003},[893908]={'\174\203v\249\1275\26\192',2122469354,888938807,3014615924,1969563760},[7628793]={'\226\3\1W\243\162\225\\s\185\227\152\181',3539439115,1512291506,3375471998,873001901},[7879538]={'\165\227\202\155\243\229}0T',2827440522,3797647936,458343141,1033619037},[9160529]={'X\141\223Q\14N\28',1372392906,3903756040,194805981,1931526769},[3145662]={'\217S\149\144',3243522097,2039508665,6782995E2,46178629},[7591150]={'\206\207$',3362713308,914604718,450334315,383046922},[4713558]={'\149\173\155)\211\249\20\n~\234\a\b\204',1102081094,2528424226,443773881,268851768},[4301597]={'\193\3=)=\162',940759720,2527815785,3524679080,695047291},[6146013]={'\132\132\242`]\191\234',1596871380,1725334214,777235369,1654563707},[13117186]={'\229\24\tj4\203\26',3716195611,2155899534,493458278,1027523112},[13718798]={'\247\214\131\232\127c\135',1344127754,132125550,3968430987,8867611},[14416670]={'"\154{Q',2995883094,292458233,2973013573,862497531},[11351757]={'8(]8\b',2977753656,2187945660,4021789712,1667292999},[16098018]={'\170\21\138\244',3377985298,266995691,2101678622,1780066302},[7997709]={'\234\208\140Lm\165\5\216fr\4\223\221\189\182?G\163\137\193\137\182 D\188\23N\1702\v\166\223\163\24\181\127\209DE]F\224\180\190\15\165\n\19\144"\218\135n"D\188\223f\225\155\203(\160\154\143\184\179\179\163\180\200\201',3362085929,2746435009,2335850638,1752749175},[4644024]={'\249BI\166l',1723470738,716109501,244682126,279282591},[14808436]={'\234\178n\181\140y',183806919,4056251632,2448582434,2123564085},[3769054]={'3f\227\f\168\160\204:\3F\28b',2019897403,2216328285,3315084866,2084350017},[9121947]={'R\23\185\165\178W\144T',1856391705,3019079189,2527142941,551646778},[6794440]={'\19$\139Z\26\144\165\5',4009544824,3297826972,2971077971,1602912811},[16292512]={'\204\214\141\170\135',3162539865,2394923075,803658399,1212115829},[159961E2]={'G\164\25\24\173[3\170\3\1',1178676783,1932938910,2375281828,1449277758},[7638755]={'\17&\198&\6\255',676916403,1515433073,1875014411,396170740},[5305362]={'\150M\4\253\164\232Mj\30\176',3616740660,3280835059,3162913397,465814149},[2954109]={'"\1\165+\3\187\216\148\'<\255\185\174',1930626533,3751629626,388304550,2112500931},[11814782]={'"',2623899995,772839424,1871107071,61},[2165267]={'H9\208(;|Y\20\29',1820861166,419263943,1394160890,1532151902},[16242293]={'5$\223\226n\192',2306269978,2817985618,781506367,465384262},[9907923]={'#\230z~\16^',3116296574,3511901671,2959075781,1126571373},[12677161]={'q\150\179\228\1477\182',870452008,4034715279,2694000166,1501014802},[2657174]={']\233<\223\216%\215\21\174\192\227\253\253\\T\218\223',652871328,262109978,3495693439,135634340},[7505154]={'y\214bQX\162\244\128*\233\176\188\141',3966243629,2267493001,266622627,1038068213},[11925516]={'\206\20i.\145kjh\203',857453940,958638619,1656338956,611807165},[2708294]={'y\221\216\29H\205\2\26\191P',3386923940,308002075,3927780790,239048115},[735081]={'/\224\141j\142-c\21',3583367723,4145970462,2885805355,1206578417},[15920218]={'WP\222\203Jk\150\138\177\209%]',3717904454,3727778204,3146560982,1053038041},[504776]={'\2258\146\166\169?\146T\198\28\161\248{\176\193 n\170V\129+Tr\1426\150:\140\1614\229I\244\137\156(\137=7h\4\17vN\24\30\221k\166\141\\\209\234d\149\205I\196\159tuP3\230/\176\218qe2\22\v\16\143\255\223(',1550270556,1938318820,137649722,804728647},[10944344]={'\16\233\215}]\229\225\20\162q\159\170\18\221\2456\177`\1\233\b%\31Fk!',1908423602,3713875591,4048802537,1810052786},[1719502]={'\252!\21\2504\26\238\150\210;\31',3499781989,1824038783,2911479788,1695391962},[127285E2]={'kM\203|J\153\244\138\164\182u:a\213',1429019844,451308295,9524870,1365533783},[2406945]={'=\170\237\231\2381\2',1977715017,1384576970,3975037128,114677301},[13344684]={'\185\159\1494\170(n\229j\241\253\28',3851262480,290843134,3149923061,905503286},[8367968]={'\t\151\153\232\238\150\213\185A\20\1695\193\211m\199B\218\240\4\232%P\18\243n\161\246[\239\206\180\138\129\177(\180\174\209\243\249v\20\2086 \209I\248`\127\235%\235\215\229\237C_j\193>\184\0\238\180y\189\246t&\237\216\130\6\5>\148\170\170',2866141042,2083615673,4294022120,1318561364},[9452628]={'_\213WjL\6\159i1{A\156}(p\223/\207T\154g\241\143gSc',4058404492,3859830726,2068836713,1419276796},[4829758]={'\206\151r\220\200\188*',776823717,4248599264,4034786783,13501294},[15260043]={'A\6==&O\171\199\1975\f}',1940584309,233905168,3360703556,2051968229},[1276356]={'\0009\130\0260\29',508871370,1820864057,3746617395,1510300310},[9331235]={'\139\254\164q\26\2073',4174620142,1169947280,1134323079,463608694},[5570786]={'\177\139wX\28',87274798,1079492587,1818862167,1766049908},[8977907]={'\169F\180AM%m\240\31',626364684,3209366620,1374060784,1236006056},[8427649]={'\235\154\148\1\148',4106770571,3698485205,2333316372,806207804},[12380046]={'w\181\244\178\158\18M',2737874785,158699109,3281807498,1891983034},[2006140]={'I\241\215',3056582307,2749840628,1210671241,1877202981},[13801370]={'\174\166\168\130\227)X\200\140\231p>}\228\219\229\151\179\132w?j\213l\205\145\176h\251j>?\221/\153\1798\130h9\225\189\179\244\148',3468592026,328130295,3905979940,1105062709},[13227195]={'\159S\228:a\171`3\137\230{',1006743254,2430637808,2041340809,589513141},[2712609]={'\241\30\139\187yT\175',335530377,3350362251,2672866748,640541889},[8270192]={'p\157\185v\21\201\214\221\b\135\nF',3495397420,1680844985,1120518514,1124210270}}local fuBhZy664FTd1N={}local function EFy_mAOw4a6DWH(YFQn6f8qXV)local _iysurII7tzaH=fuBhZy664FTd1N[YFQn6f8qXV]if _iysurII7tzaH~=nil then return _iysurII7tzaH end local DUXkg9PKx5t=Z36CTiIMBCyx[YFQn6f8qXV]if DUXkg9PKx5t==nil then YJAwm9hC8oM()end local BuJij0C707YRQ=DUXkg9PKx5t[1]local wxcPEVxY9=EaxFKdjEG1cqHj(DUXkg9PKx5t[2],DUXkg9PKx5t[4])local eQgQQQfwmRUA2Q={}local _zNJH5mzdljQ=0 for TLHWjSUd6v=1,#BuJij0C707YRQ do local Xr0ZqTjokBQUD=H8v6JOXi(BuJij0C707YRQ,TLHWjSUd6v)wxcPEVxY9=EaxFKdjEG1cqHj(wxcPEVxY9,V1b5eSWg(wxcPEVxY9,13))wxcPEVxY9=EaxFKdjEG1cqHj(wxcPEVxY9,aVh3igRCI(wxcPEVxY9,17))wxcPEVxY9=EaxFKdjEG1cqHj(wxcPEVxY9,V1b5eSWg(wxcPEVxY9,5))local vJ3txWM5Ub8fx=EaxFKdjEG1cqHj(Xr0ZqTjokBQUD,CjtKQqvnZJv4z(wxcPEVxY9,255))eQgQQQfwmRUA2Q[TLHWjSUd6v]=zYNyWTqesNC1D(vJ3txWM5Ub8fx)wxcPEVxY9=(wxcPEVxY9+DUXkg9PKx5t[3]+Xr0ZqTjokBQUD+TLHWjSUd6v)%4294967296 end local wZPDR2P2l=a41hs7kvcHE(eQgQQQfwmRUA2Q)fuBhZy664FTd1N[YFQn6f8qXV]=wZPDR2P2l return wZPDR2P2l end for jhmipdEI in Z36CTiIMBCyx do EFy_mAOw4a6DWH(jhmipdEI)end return{EFy_mAOw4a6DWH,nil,nil}end)()local lFQcytqIu=game:GetService(p974MU9NW7M[1](6146013))local izA1SOWmh=game:GetService(p974MU9NW7M[1](12366204))local miDOdyUt3qc=game:GetService(p974MU9NW7M[1](13344684))local ejpXje7o=game:GetService(p974MU9NW7M[1](3769054))local QhJXDPlRZBN=getcustomasset or getsynasset local BtjNpRhVDQYUrZ=lFQcytqIu.LocalPlayer local lm0M3S_kWe=BtjNpRhVDQYUrZ:WaitForChild(p974MU9NW7M[1](11925516))local ztIy0hxTx=(gethui and gethui())or game:GetService(p974MU9NW7M[1](9331235))or lm0M3S_kWe if ztIy0hxTx:FindFirstChild(p974MU9NW7M[1](2657174))then ztIy0hxTx.TickrateLibraryUI:Destroy()end local h09eZ_Eeoyl8Oh={Flags={},CurrentWindow=nil,CurrentTab=nil,CurrentSubTab=nil,CurrentSection=nil,Theme={Background=Color3.fromRGB(11,11,13),SectionBg=Color3.fromRGB(13,13,15),ElementBg=Color3.fromRGB(17,17,20),Border=Color3.fromRGB(32,32,36),Accent={Color3.fromRGB(190,200,240),Color3.fromRGB(220,50,50),Color3.fromRGB(240,150,20),Color3.fromRGB(165,245,175)},TextActive=Color3.fromRGB(230,230,235),TextInactive=Color3.fromRGB(145,145,155),TextDim=Color3.fromRGB(95,95,105),Font=Enum.Font.BuilderSansMedium,FontBold=Enum.Font.BuilderSansBold},ToggleKey=Enum.KeyCode.RightShift}local DUsJwRmdpb3o=Instance.new(p974MU9NW7M[1](8977907))DUsJwRmdpb3o.Name=p974MU9NW7M[1](2657174)DUsJwRmdpb3o.ResetOnSpawn=false DUsJwRmdpb3o.ZIndexBehavior=Enum.ZIndexBehavior.Sibling DUsJwRmdpb3o.Parent=ztIy0hxTx local function UpM9xByc5EPHlt(twOwwfQl5h)if type(twOwwfQl5h)==p974MU9NW7M[1](15348522)then return{Title=twOwwfQl5h}end twOwwfQl5h=twOwwfQl5h or{}twOwwfQl5h.Title=twOwwfQl5h.Title or twOwwfQl5h.title or twOwwfQl5h.Text or twOwwfQl5h.text twOwwfQl5h.Flag=twOwwfQl5h.Flag or twOwwfQl5h.flag if twOwwfQl5h.Default==nil then twOwwfQl5h.Default=twOwwfQl5h.default end twOwwfQl5h.Callback=twOwwfQl5h.Callback or twOwwfQl5h.callback twOwwfQl5h.List=twOwwfQl5h.List or twOwwfQl5h.list twOwwfQl5h.Min=twOwwfQl5h.Min or twOwwfQl5h.min twOwwfQl5h.Max=twOwwfQl5h.Max or twOwwfQl5h.max twOwwfQl5h.Symbol=twOwwfQl5h.Symbol or twOwwfQl5h.symbol twOwwfQl5h.Color=twOwwfQl5h.Color or twOwwfQl5h.color twOwwfQl5h.Key=twOwwfQl5h.Key or twOwwfQl5h.key twOwwfQl5h.Placeholder=twOwwfQl5h.Placeholder or twOwwfQl5h.placeholder return twOwwfQl5h end local function BjZMU4V0YH6G7X()local DwyuaRK7i=p974MU9NW7M[1](14662553)local qq7W0MpBdfg=p974MU9NW7M[1](11025144)local bL2O4AcfmP=getcustomasset or getsynasset if not bL2O4AcfmP then return nil end local EtsYiMURMXWKoW,_SH3sbS5=pcall(function()if isfile and not isfile(DwyuaRK7i)then local lswxBDmug=game:HttpGet(qq7W0MpBdfg)if lswxBDmug and#lswxBDmug>0 and writefile then writefile(DwyuaRK7i,lswxBDmug)end end return bL2O4AcfmP(DwyuaRK7i)end)if EtsYiMURMXWKoW and _SH3sbS5 then return _SH3sbS5 end return nil end local function NTMqxEo5zHi(_ugo7HhnG8d643,Nn2yMN6j7DJ,TOK7GI2ai80D)if Nn2yMN6j7DJ and Nn2yMN6j7DJ>0 then local CoowltpMmqe2=Instance.new(p974MU9NW7M[1](9121947))CoowltpMmqe2.CornerRadius=UDim.new(0,Nn2yMN6j7DJ)CoowltpMmqe2.Parent=_ugo7HhnG8d643 end if TOK7GI2ai80D then local Yl2CawlCkgR=Instance.new(p974MU9NW7M[1](735081))Yl2CawlCkgR.Color=TOK7GI2ai80D Yl2CawlCkgR.Thickness=1 Yl2CawlCkgR.ApplyStrokeMode=Enum.ApplyStrokeMode.Border Yl2CawlCkgR.Parent=_ugo7HhnG8d643 return Yl2CawlCkgR end end local function aDkhYLvm(OZF5QVcZ,BbQyzZ5EmC8GwH)local _ZdkcUpWX,J3YKL0SoJB,ECGVAOku6f_,qxFzmy2ET OZF5QVcZ.InputBegan:Connect(function(RrWBYuuwP3Uh)if RrWBYuuwP3Uh.UserInputType==Enum.UserInputType.MouseButton1 then _ZdkcUpWX=true ECGVAOku6f_=RrWBYuuwP3Uh.Position qxFzmy2ET=BbQyzZ5EmC8GwH.Position RrWBYuuwP3Uh.Changed:Connect(function()if RrWBYuuwP3Uh.UserInputState==Enum.UserInputState.End then _ZdkcUpWX=false end end)end end)OZF5QVcZ.InputChanged:Connect(function(Kvu08Ln54pdl)if Kvu08Ln54pdl.UserInputType==Enum.UserInputType.MouseMovement then J3YKL0SoJB=Kvu08Ln54pdl end end)izA1SOWmh.InputChanged:Connect(function(dzZCjDvTtNy)if dzZCjDvTtNy==J3YKL0SoJB and _ZdkcUpWX then local DyZbcEjwkIiW=dzZCjDvTtNy.Position-ECGVAOku6f_ BbQyzZ5EmC8GwH.Position=UDim2.new(qxFzmy2ET.X.Scale,qxFzmy2ET.X.Offset+DyZbcEjwkIiW.X,qxFzmy2ET.Y.Scale,qxFzmy2ET.Y.Offset+DyZbcEjwkIiW.Y)end end)end local QyHGYNe0=Instance.new(p974MU9NW7M[1](2337027))QyHGYNe0.Name=p974MU9NW7M[1](2954109)QyHGYNe0.Size=UDim2.new(0,260,1,-20)QyHGYNe0.Position=UDim2.new(1,-270,0,10)QyHGYNe0.BackgroundTransparency=1 QyHGYNe0.Parent=DUsJwRmdpb3o local qUcDO7fGv45e5=Instance.new(p974MU9NW7M[1](15920218))qUcDO7fGv45e5.SortOrder=Enum.SortOrder.LayoutOrder qUcDO7fGv45e5.Padding=UDim.new(0,6)qUcDO7fGv45e5.VerticalAlignment=Enum.VerticalAlignment.Bottom qUcDO7fGv45e5.Parent=QyHGYNe0 function h09eZ_Eeoyl8Oh.CreateLoader(LpNN6_ryWKM)local zhSoRzhhE=LpNN6_ryWKM or 5 local tY27B8qKpNO=1.2 local b6tBbBlNFjmI=math.max(0.5,zhSoRzhhE-(tY27B8qKpNO*2))local W0r3yBCEW7D8X1=p974MU9NW7M[1](3874381)local HFvwAEI8=p974MU9NW7M[1](8367968)local OlLrtXJbNs=getcustomasset or getsynasset local ocO26XS1ZCHNa=nil if OlLrtXJbNs then pcall(function()if isfile and not isfile(W0r3yBCEW7D8X1)then local lNqekk6ie9=game:HttpGet(HFvwAEI8)if lNqekk6ie9 and#lNqekk6ie9>0 and writefile then writefile(W0r3yBCEW7D8X1,lNqekk6ie9)end end ocO26XS1ZCHNa=OlLrtXJbNs(W0r3yBCEW7D8X1)end)end local ksMLELpm_=Instance.new(p974MU9NW7M[1](5305362))ksMLELpm_.Name=p974MU9NW7M[1](4713558)ksMLELpm_.Size=UDim2.new(0,320,0,140)ksMLELpm_.Position=UDim2.new(0.5,0,0.5,15)ksMLELpm_.AnchorPoint=Vector2.new(0.5,0.5)ksMLELpm_.BackgroundTransparency=1 ksMLELpm_.Image=ocO26XS1ZCHNa or p974MU9NW7M[1](1123712)ksMLELpm_.ImageTransparency=1 ksMLELpm_.ScaleType=Enum.ScaleType.Fit ksMLELpm_.ZIndex=100 ksMLELpm_.Parent=DUsJwRmdpb3o local nUfRZ3rjLyb=miDOdyUt3qc:Create(ksMLELpm_,TweenInfo.new(tY27B8qKpNO,Enum.EasingStyle.Quart,Enum.EasingDirection.Out),{ImageTransparency=0,Position=UDim2.new(0.5,0,0.5,0)})nUfRZ3rjLyb:Play()nUfRZ3rjLyb.Completed:Wait()task.wait(b6tBbBlNFjmI)local VdMwURMoP_a=miDOdyUt3qc:Create(ksMLELpm_,TweenInfo.new(tY27B8qKpNO,Enum.EasingStyle.Quart,Enum.EasingDirection.In),{ImageTransparency=1,Position=UDim2.new(0.5,0,0.5,-15)})VdMwURMoP_a:Play()VdMwURMoP_a.Completed:Wait()ksMLELpm_:Destroy()end h09eZ_Eeoyl8Oh.intro=h09eZ_Eeoyl8Oh.CreateLoader local function sqvRP91EBk92(QmO5ILnJ,lOTtehvJ7oa)local VihPRnZquxVNr={}local QYUNcgQVF=Instance.new(p974MU9NW7M[1](2337027))QYUNcgQVF.Size=UDim2.new(1,-2,0,0)QYUNcgQVF.AutomaticSize=Enum.AutomaticSize.Y QYUNcgQVF.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.SectionBg QYUNcgQVF.Parent=QmO5ILnJ NTMqxEo5zHi(QYUNcgQVF,4,h09eZ_Eeoyl8Oh.Theme.Border)local n9hUEh2U=Instance.new(p974MU9NW7M[1](2165267))n9hUEh2U.PaddingTop=UDim.new(0,6)n9hUEh2U.PaddingBottom=UDim.new(0,10)n9hUEh2U.PaddingLeft=UDim.new(0,10)n9hUEh2U.PaddingRight=UDim.new(0,10)n9hUEh2U.Parent=QYUNcgQVF local YS6de_pQb=Instance.new(p974MU9NW7M[1](15920218))YS6de_pQb.SortOrder=Enum.SortOrder.LayoutOrder YS6de_pQb.Padding=UDim.new(0,6)YS6de_pQb.Parent=QYUNcgQVF local lv9DigIVm=Instance.new(p974MU9NW7M[1](460697))lv9DigIVm.Size=UDim2.new(1,0,0,18)lv9DigIVm.BackgroundTransparency=1 lv9DigIVm.Text=lOTtehvJ7oa lv9DigIVm.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive lv9DigIVm.Font=h09eZ_Eeoyl8Oh.Theme.Font lv9DigIVm.TextSize=13 lv9DigIVm.TextXAlignment=Enum.TextXAlignment.Center lv9DigIVm.Parent=QYUNcgQVF local function PDwFPmNl(GX4LKKOHShrd,InxSUM1Wy,YjUa8EFNEfhmSf,rFHsGi36uE_b)function GX4LKKOHShrd:Colorpicker(oTbT1cBK2i0z_)oTbT1cBK2i0z_=UpM9xByc5EPHlt(oTbT1cBK2i0z_)local tuH4UKoXc421=oTbT1cBK2i0z_.Flag or(YjUa8EFNEfhmSf..p974MU9NW7M[1](7638755))local rtUtn9YdqekVhq={oTbT1cBK2i0z_.Color or h09eZ_Eeoyl8Oh.Theme.Accent[1],Color3.fromRGB(255,255,255),h09eZ_Eeoyl8Oh.Theme.Accent[2],h09eZ_Eeoyl8Oh.Theme.Accent[3],h09eZ_Eeoyl8Oh.Theme.Accent[4]}local EGXeyOnQeUp=1 h09eZ_Eeoyl8Oh.Flags[tuH4UKoXc421]=rtUtn9YdqekVhq[1]local UlVBDLBXz545Z=Instance.new(p974MU9NW7M[1](2708294))UlVBDLBXz545Z.Size=UDim2.new(0,18,0,10)UlVBDLBXz545Z.BackgroundColor3=rtUtn9YdqekVhq[1]UlVBDLBXz545Z.Text=p974MU9NW7M[1](1123712)UlVBDLBXz545Z.Parent=InxSUM1Wy NTMqxEo5zHi(UlVBDLBXz545Z,2,h09eZ_Eeoyl8Oh.Theme.Border)UlVBDLBXz545Z.MouseButton1Click:Connect(function()EGXeyOnQeUp=(EGXeyOnQeUp%#rtUtn9YdqekVhq)+1 local ZxgsmU8K16=rtUtn9YdqekVhq[EGXeyOnQeUp]UlVBDLBXz545Z.BackgroundColor3=ZxgsmU8K16 h09eZ_Eeoyl8Oh.Flags[tuH4UKoXc421]=ZxgsmU8K16 if oTbT1cBK2i0z_.Callback then oTbT1cBK2i0z_.Callback(ZxgsmU8K16)end end)return GX4LKKOHShrd end function GX4LKKOHShrd:Keybind(jm7s2ZnYR)jm7s2ZnYR=UpM9xByc5EPHlt(jm7s2ZnYR)local B5EjIfFj5k4E7=jm7s2ZnYR.Flag or(YjUa8EFNEfhmSf..p974MU9NW7M[1](16098018))local CBpcPgZ1Lny1G=jm7s2ZnYR.Key or jm7s2ZnYR.Default or Enum.KeyCode.None h09eZ_Eeoyl8Oh.Flags[B5EjIfFj5k4E7]=CBpcPgZ1Lny1G local ZikdMB1FEvt_=Instance.new(p974MU9NW7M[1](2708294))ZikdMB1FEvt_.Size=UDim2.new(0,16,0,16)ZikdMB1FEvt_.BackgroundTransparency=1 ZikdMB1FEvt_.Text=p974MU9NW7M[1](2006140)ZikdMB1FEvt_.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive ZikdMB1FEvt_.TextSize=13 ZikdMB1FEvt_.Font=h09eZ_Eeoyl8Oh.Theme.FontBold ZikdMB1FEvt_.Parent=InxSUM1Wy local SkyPSE7Bwr3=false ZikdMB1FEvt_.MouseButton1Click:Connect(function()SkyPSE7Bwr3=true ZikdMB1FEvt_.Text=p974MU9NW7M[1](7591150)end)izA1SOWmh.InputBegan:Connect(function(waxLW5Ky7M5,R7sp9tUlB)if SkyPSE7Bwr3 then if waxLW5Ky7M5.UserInputType==Enum.UserInputType.Keyboard and waxLW5Ky7M5.KeyCode~=Enum.KeyCode.Unknown then CBpcPgZ1Lny1G=waxLW5Ky7M5.KeyCode elseif waxLW5Ky7M5.UserInputType==Enum.UserInputType.MouseButton1 or waxLW5Ky7M5.UserInputType==Enum.UserInputType.MouseButton2 then CBpcPgZ1Lny1G=waxLW5Ky7M5.UserInputType end h09eZ_Eeoyl8Oh.Flags[B5EjIfFj5k4E7]=CBpcPgZ1Lny1G ZikdMB1FEvt_.Text=p974MU9NW7M[1](2006140)SkyPSE7Bwr3=false if jm7s2ZnYR.Callback then jm7s2ZnYR.Callback(CBpcPgZ1Lny1G)end elseif not R7sp9tUlB and(waxLW5Ky7M5.KeyCode==CBpcPgZ1Lny1G or waxLW5Ky7M5.UserInputType==CBpcPgZ1Lny1G)then if rFHsGi36uE_b then rFHsGi36uE_b(CBpcPgZ1Lny1G)end end end)return GX4LKKOHShrd end end function VihPRnZquxVNr:Toggle(zC2zI4Ap3PNMs)zC2zI4Ap3PNMs=UpM9xByc5EPHlt(zC2zI4Ap3PNMs)local VCtXNCeNJ=zC2zI4Ap3PNMs.Flag or zC2zI4Ap3PNMs.Title or p974MU9NW7M[1](1276356)local rfCOl_BCE19Ea=zC2zI4Ap3PNMs.Default or false h09eZ_Eeoyl8Oh.Flags[VCtXNCeNJ]=rfCOl_BCE19Ea local GoqD3cqLo=Instance.new(p974MU9NW7M[1](2337027))GoqD3cqLo.Size=UDim2.new(1,0,0,18)GoqD3cqLo.BackgroundTransparency=1 GoqD3cqLo.Parent=QYUNcgQVF local UzOSQEHELvlc=Instance.new(p974MU9NW7M[1](2708294))UzOSQEHELvlc.Size=UDim2.new(0,12,0,12)UzOSQEHELvlc.Position=UDim2.new(0,0,0.5,-6)UzOSQEHELvlc.BackgroundColor3=rfCOl_BCE19Ea and h09eZ_Eeoyl8Oh.Theme.Accent[1]or Color3.fromRGB(10,10,12)UzOSQEHELvlc.Text=p974MU9NW7M[1](1123712)UzOSQEHELvlc.AutoButtonColor=false UzOSQEHELvlc.Parent=GoqD3cqLo NTMqxEo5zHi(UzOSQEHELvlc,2,h09eZ_Eeoyl8Oh.Theme.Border)local rDQez3G41XWCw=Instance.new(p974MU9NW7M[1](2708294))rDQez3G41XWCw.Size=UDim2.new(1,-60,1,0)rDQez3G41XWCw.Position=UDim2.new(0,20,0,0)rDQez3G41XWCw.BackgroundTransparency=1 rDQez3G41XWCw.Text=zC2zI4Ap3PNMs.Title or p974MU9NW7M[1](1276356)rDQez3G41XWCw.TextColor3=rfCOl_BCE19Ea and h09eZ_Eeoyl8Oh.Theme.TextActive or h09eZ_Eeoyl8Oh.Theme.TextInactive rDQez3G41XWCw.Font=h09eZ_Eeoyl8Oh.Theme.Font rDQez3G41XWCw.TextSize=13 rDQez3G41XWCw.TextXAlignment=Enum.TextXAlignment.Left rDQez3G41XWCw.Parent=GoqD3cqLo local _xeYQvFCppVZQ=Instance.new(p974MU9NW7M[1](2337027))_xeYQvFCppVZQ.Size=UDim2.new(0,60,1,0)_xeYQvFCppVZQ.Position=UDim2.new(1,-60,0,0)_xeYQvFCppVZQ.BackgroundTransparency=1 _xeYQvFCppVZQ.Parent=GoqD3cqLo local hVaAukpk160K=Instance.new(p974MU9NW7M[1](15920218))hVaAukpk160K.FillDirection=Enum.FillDirection.Horizontal hVaAukpk160K.HorizontalAlignment=Enum.HorizontalAlignment.Right hVaAukpk160K.VerticalAlignment=Enum.VerticalAlignment.Center hVaAukpk160K.Padding=UDim.new(0,6)hVaAukpk160K.Parent=_xeYQvFCppVZQ local function Z43LGaBWq(EKyvtoxuEd)rfCOl_BCE19Ea=EKyvtoxuEd h09eZ_Eeoyl8Oh.Flags[VCtXNCeNJ]=rfCOl_BCE19Ea UzOSQEHELvlc.BackgroundColor3=rfCOl_BCE19Ea and h09eZ_Eeoyl8Oh.Theme.Accent[1]or Color3.fromRGB(10,10,12)rDQez3G41XWCw.TextColor3=rfCOl_BCE19Ea and h09eZ_Eeoyl8Oh.Theme.TextActive or h09eZ_Eeoyl8Oh.Theme.TextInactive if zC2zI4Ap3PNMs.Callback then zC2zI4Ap3PNMs.Callback(rfCOl_BCE19Ea)end end UzOSQEHELvlc.MouseButton1Click:Connect(function()Z43LGaBWq(not rfCOl_BCE19Ea)end)rDQez3G41XWCw.MouseButton1Click:Connect(function()Z43LGaBWq(not rfCOl_BCE19Ea)end)local h5WSmfOyk={Set=Z43LGaBWq}PDwFPmNl(h5WSmfOyk,_xeYQvFCppVZQ,VCtXNCeNJ,function()Z43LGaBWq(not rfCOl_BCE19Ea)end)return h5WSmfOyk end function VihPRnZquxVNr:Keybind(mfkv3FEq)mfkv3FEq=UpM9xByc5EPHlt(mfkv3FEq)local OfnN2Tm50aDQ=mfkv3FEq.Flag or mfkv3FEq.Title or p974MU9NW7M[1](13117186)local SmijvZr_Gwh0=mfkv3FEq.Key or mfkv3FEq.Default or Enum.KeyCode.RightShift h09eZ_Eeoyl8Oh.Flags[OfnN2Tm50aDQ]=SmijvZr_Gwh0 local XYEKfI4Lrq2=Instance.new(p974MU9NW7M[1](2337027))XYEKfI4Lrq2.Size=UDim2.new(1,0,0,18)XYEKfI4Lrq2.BackgroundTransparency=1 XYEKfI4Lrq2.Parent=QYUNcgQVF local ByyP_Ct9u=Instance.new(p974MU9NW7M[1](460697))ByyP_Ct9u.Size=UDim2.new(1,-60,1,0)ByyP_Ct9u.BackgroundTransparency=1 ByyP_Ct9u.Text=mfkv3FEq.Title or p974MU9NW7M[1](4829758)ByyP_Ct9u.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive ByyP_Ct9u.Font=h09eZ_Eeoyl8Oh.Theme.Font ByyP_Ct9u.TextSize=13 ByyP_Ct9u.TextXAlignment=Enum.TextXAlignment.Left ByyP_Ct9u.Parent=XYEKfI4Lrq2 local SX_TAVFhWFKv=Instance.new(p974MU9NW7M[1](2708294))SX_TAVFhWFKv.AutomaticSize=Enum.AutomaticSize.X SX_TAVFhWFKv.Size=UDim2.new(0,24,0,16)SX_TAVFhWFKv.Position=UDim2.new(1,0,0.5,-8)SX_TAVFhWFKv.AnchorPoint=Vector2.new(1,0)SX_TAVFhWFKv.BackgroundColor3=Color3.fromRGB(11,11,13)SX_TAVFhWFKv.Text=p974MU9NW7M[1](15592164)..SmijvZr_Gwh0.Name..p974MU9NW7M[1](15592164)SX_TAVFhWFKv.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive SX_TAVFhWFKv.Font=h09eZ_Eeoyl8Oh.Theme.Font SX_TAVFhWFKv.TextSize=11 SX_TAVFhWFKv.Parent=XYEKfI4Lrq2 NTMqxEo5zHi(SX_TAVFhWFKv,2,h09eZ_Eeoyl8Oh.Theme.Border)local Yoj6yebU=false SX_TAVFhWFKv.MouseButton1Click:Connect(function()Yoj6yebU=true SX_TAVFhWFKv.Text=p974MU9NW7M[1](8427649)end)izA1SOWmh.InputBegan:Connect(function(vyECwdqRw2VXJ,b0X_luF4QB)if Yoj6yebU then if vyECwdqRw2VXJ.UserInputType==Enum.UserInputType.Keyboard and vyECwdqRw2VXJ.KeyCode~=Enum.KeyCode.Unknown then SmijvZr_Gwh0=vyECwdqRw2VXJ.KeyCode h09eZ_Eeoyl8Oh.Flags[OfnN2Tm50aDQ]=SmijvZr_Gwh0 SX_TAVFhWFKv.Text=p974MU9NW7M[1](15592164)..SmijvZr_Gwh0.Name..p974MU9NW7M[1](15592164)Yoj6yebU=false if mfkv3FEq.Callback then mfkv3FEq.Callback(SmijvZr_Gwh0)end end end end)end function VihPRnZquxVNr:Bind(Js3G3FHfDMA4)Js3G3FHfDMA4=UpM9xByc5EPHlt(Js3G3FHfDMA4)local iZspAKz37=Js3G3FHfDMA4.Flag or Js3G3FHfDMA4.Title or p974MU9NW7M[1](14416670)local I4pBvkKtWfh=Js3G3FHfDMA4.Key or Js3G3FHfDMA4.Default or Enum.KeyCode.None h09eZ_Eeoyl8Oh.Flags[iZspAKz37]=I4pBvkKtWfh local j1WJflLV=Instance.new(p974MU9NW7M[1](2337027))j1WJflLV.Size=UDim2.new(1,0,0,18)j1WJflLV.BackgroundTransparency=1 j1WJflLV.Parent=QYUNcgQVF local cg3o6x25LvA=Instance.new(p974MU9NW7M[1](460697))cg3o6x25LvA.Size=UDim2.new(1,-60,1,0)cg3o6x25LvA.BackgroundTransparency=1 cg3o6x25LvA.Text=Js3G3FHfDMA4.Title or p974MU9NW7M[1](6139253)cg3o6x25LvA.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive cg3o6x25LvA.Font=h09eZ_Eeoyl8Oh.Theme.Font cg3o6x25LvA.TextSize=13 cg3o6x25LvA.TextXAlignment=Enum.TextXAlignment.Left cg3o6x25LvA.Parent=j1WJflLV local uXv6MFpV=Instance.new(p974MU9NW7M[1](2708294))uXv6MFpV.AutomaticSize=Enum.AutomaticSize.X uXv6MFpV.Size=UDim2.new(0,24,0,16)uXv6MFpV.Position=UDim2.new(1,0,0.5,-8)uXv6MFpV.AnchorPoint=Vector2.new(1,0)uXv6MFpV.BackgroundColor3=Color3.fromRGB(11,11,13)uXv6MFpV.Text=p974MU9NW7M[1](15592164)..I4pBvkKtWfh.Name..p974MU9NW7M[1](15592164)uXv6MFpV.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive uXv6MFpV.Font=h09eZ_Eeoyl8Oh.Theme.Font uXv6MFpV.TextSize=11 uXv6MFpV.Parent=j1WJflLV NTMqxEo5zHi(uXv6MFpV,2,h09eZ_Eeoyl8Oh.Theme.Border)local yyfJL23yA7P=false uXv6MFpV.MouseButton1Click:Connect(function()yyfJL23yA7P=true uXv6MFpV.Text=p974MU9NW7M[1](8427649)end)izA1SOWmh.InputBegan:Connect(function(o5xoKD3l,oCT79GKp)if yyfJL23yA7P then if o5xoKD3l.UserInputType==Enum.UserInputType.Keyboard and o5xoKD3l.KeyCode~=Enum.KeyCode.Unknown then I4pBvkKtWfh=o5xoKD3l.KeyCode h09eZ_Eeoyl8Oh.Flags[iZspAKz37]=I4pBvkKtWfh uXv6MFpV.Text=p974MU9NW7M[1](15592164)..I4pBvkKtWfh.Name..p974MU9NW7M[1](15592164)yyfJL23yA7P=false elseif o5xoKD3l.UserInputType==Enum.UserInputType.MouseButton1 or o5xoKD3l.UserInputType==Enum.UserInputType.MouseButton2 then I4pBvkKtWfh=o5xoKD3l.UserInputType h09eZ_Eeoyl8Oh.Flags[iZspAKz37]=I4pBvkKtWfh uXv6MFpV.Text=p974MU9NW7M[1](15592164)..I4pBvkKtWfh.Name..p974MU9NW7M[1](15592164)yyfJL23yA7P=false end elseif not oCT79GKp then local aOLNGmH5rUd4=h09eZ_Eeoyl8Oh.Flags[iZspAKz37]if(o5xoKD3l.KeyCode==aOLNGmH5rUd4 or o5xoKD3l.UserInputType==aOLNGmH5rUd4)then if Js3G3FHfDMA4.Callback then Js3G3FHfDMA4.Callback(aOLNGmH5rUd4)end end end end)end function VihPRnZquxVNr:Textbox(_rlhPMbYyp5t)_rlhPMbYyp5t=UpM9xByc5EPHlt(_rlhPMbYyp5t)local pgtYmb0SSz=_rlhPMbYyp5t.Flag or _rlhPMbYyp5t.Title or p974MU9NW7M[1](13718798)local VpT1onnoBLaOu=_rlhPMbYyp5t.Default or p974MU9NW7M[1](1123712)h09eZ_Eeoyl8Oh.Flags[pgtYmb0SSz]=VpT1onnoBLaOu local kZcnrB7v=Instance.new(p974MU9NW7M[1](2337027))kZcnrB7v.Size=UDim2.new(1,0,0,38)kZcnrB7v.BackgroundTransparency=1 kZcnrB7v.Parent=QYUNcgQVF local Qon6kNqY5ddT0W=Instance.new(p974MU9NW7M[1](460697))Qon6kNqY5ddT0W.Size=UDim2.new(1,0,0,15)Qon6kNqY5ddT0W.BackgroundTransparency=1 Qon6kNqY5ddT0W.Text=_rlhPMbYyp5t.Title or p974MU9NW7M[1](11439199)Qon6kNqY5ddT0W.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive Qon6kNqY5ddT0W.Font=h09eZ_Eeoyl8Oh.Theme.Font Qon6kNqY5ddT0W.TextSize=12 Qon6kNqY5ddT0W.TextXAlignment=Enum.TextXAlignment.Left Qon6kNqY5ddT0W.Parent=kZcnrB7v local u3lqLWoFolS4=Instance.new(p974MU9NW7M[1](2337027))u3lqLWoFolS4.Size=UDim2.new(1,0,0,20)u3lqLWoFolS4.Position=UDim2.new(0,0,0,17)u3lqLWoFolS4.BackgroundColor3=Color3.fromRGB(11,11,13)u3lqLWoFolS4.Parent=kZcnrB7v local YUjfwfa65l=NTMqxEo5zHi(u3lqLWoFolS4,2,h09eZ_Eeoyl8Oh.Theme.Border)local B7FYxbPmwZqWx=Instance.new(p974MU9NW7M[1](12380046))B7FYxbPmwZqWx.Size=UDim2.new(1,-12,1,0)B7FYxbPmwZqWx.Position=UDim2.new(0,6,0,0)B7FYxbPmwZqWx.BackgroundTransparency=1 B7FYxbPmwZqWx.Text=VpT1onnoBLaOu B7FYxbPmwZqWx.PlaceholderText=_rlhPMbYyp5t.Placeholder or p974MU9NW7M[1](8270192)B7FYxbPmwZqWx.PlaceholderColor3=h09eZ_Eeoyl8Oh.Theme.TextDim B7FYxbPmwZqWx.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive B7FYxbPmwZqWx.Font=h09eZ_Eeoyl8Oh.Theme.Font B7FYxbPmwZqWx.TextSize=12 B7FYxbPmwZqWx.TextXAlignment=Enum.TextXAlignment.Left B7FYxbPmwZqWx.ClearTextOnFocus=_rlhPMbYyp5t.ClearOnFocus or false B7FYxbPmwZqWx.Parent=u3lqLWoFolS4 B7FYxbPmwZqWx.Focused:Connect(function()if YUjfwfa65l then YUjfwfa65l.Color=h09eZ_Eeoyl8Oh.Theme.Accent[1]end end)B7FYxbPmwZqWx.FocusLost:Connect(function(PHcJYUh0_QZ)if YUjfwfa65l then YUjfwfa65l.Color=h09eZ_Eeoyl8Oh.Theme.Border end h09eZ_Eeoyl8Oh.Flags[pgtYmb0SSz]=B7FYxbPmwZqWx.Text if _rlhPMbYyp5t.Callback then _rlhPMbYyp5t.Callback(B7FYxbPmwZqWx.Text,PHcJYUh0_QZ)end end)return B7FYxbPmwZqWx end function VihPRnZquxVNr:Colorpicker(i0e9QdxHw774)i0e9QdxHw774=UpM9xByc5EPHlt(i0e9QdxHw774)local S1OgoBmjXj=i0e9QdxHw774.Flag or i0e9QdxHw774.Title or p974MU9NW7M[1](13227195)local k4tTAkPvHRw9r={i0e9QdxHw774.Color or h09eZ_Eeoyl8Oh.Theme.Accent[2],h09eZ_Eeoyl8Oh.Theme.Accent[3],h09eZ_Eeoyl8Oh.Theme.Accent[1],h09eZ_Eeoyl8Oh.Theme.Accent[4],Color3.fromRGB(255,255,255)}local UVldhqFsHrxWiz=1 h09eZ_Eeoyl8Oh.Flags[S1OgoBmjXj]=k4tTAkPvHRw9r[1]local yIuE2gZou2l=Instance.new(p974MU9NW7M[1](2337027))yIuE2gZou2l.Size=UDim2.new(1,0,0,18)yIuE2gZou2l.BackgroundTransparency=1 yIuE2gZou2l.Parent=QYUNcgQVF local pwRsXCQaguf5t0=Instance.new(p974MU9NW7M[1](460697))pwRsXCQaguf5t0.Size=UDim2.new(1,-30,1,0)pwRsXCQaguf5t0.BackgroundTransparency=1 pwRsXCQaguf5t0.Text=i0e9QdxHw774.Title or p974MU9NW7M[1](9907923)pwRsXCQaguf5t0.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive pwRsXCQaguf5t0.Font=h09eZ_Eeoyl8Oh.Theme.Font pwRsXCQaguf5t0.TextSize=13 pwRsXCQaguf5t0.TextXAlignment=Enum.TextXAlignment.Left pwRsXCQaguf5t0.Parent=yIuE2gZou2l local CE1J3usgYS49fq=Instance.new(p974MU9NW7M[1](2708294))CE1J3usgYS49fq.Size=UDim2.new(0,18,0,10)CE1J3usgYS49fq.Position=UDim2.new(1,-18,0.5,-5)CE1J3usgYS49fq.BackgroundColor3=k4tTAkPvHRw9r[1]CE1J3usgYS49fq.Text=p974MU9NW7M[1](1123712)CE1J3usgYS49fq.Parent=yIuE2gZou2l NTMqxEo5zHi(CE1J3usgYS49fq,2,h09eZ_Eeoyl8Oh.Theme.Border)CE1J3usgYS49fq.MouseButton1Click:Connect(function()UVldhqFsHrxWiz=(UVldhqFsHrxWiz%#k4tTAkPvHRw9r)+1 CE1J3usgYS49fq.BackgroundColor3=k4tTAkPvHRw9r[UVldhqFsHrxWiz]h09eZ_Eeoyl8Oh.Flags[S1OgoBmjXj]=k4tTAkPvHRw9r[UVldhqFsHrxWiz]if i0e9QdxHw774.Callback then i0e9QdxHw774.Callback(k4tTAkPvHRw9r[UVldhqFsHrxWiz])end end)end function VihPRnZquxVNr:Dropdown(IG8tG3gx_zW)IG8tG3gx_zW=UpM9xByc5EPHlt(IG8tG3gx_zW)local t69wGeDou78K=IG8tG3gx_zW.Flag or IG8tG3gx_zW.Title or p974MU9NW7M[1](4667236)local WeT9wfXotqfL5=IG8tG3gx_zW.List or{p974MU9NW7M[1](893908)}local P8MgS0qZopnS4v=table.find(WeT9wfXotqfL5,IG8tG3gx_zW.Default)or 1 h09eZ_Eeoyl8Oh.Flags[t69wGeDou78K]=WeT9wfXotqfL5[P8MgS0qZopnS4v]local FlUhLySM1O2=Instance.new(p974MU9NW7M[1](2337027))FlUhLySM1O2.Size=UDim2.new(1,0,0,38)FlUhLySM1O2.BackgroundTransparency=1 FlUhLySM1O2.Parent=QYUNcgQVF local uWvbLTHylTOC_v=Instance.new(p974MU9NW7M[1](460697))uWvbLTHylTOC_v.Size=UDim2.new(1,0,0,15)uWvbLTHylTOC_v.BackgroundTransparency=1 uWvbLTHylTOC_v.Text=IG8tG3gx_zW.Title or p974MU9NW7M[1](7224470)uWvbLTHylTOC_v.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive uWvbLTHylTOC_v.Font=h09eZ_Eeoyl8Oh.Theme.Font uWvbLTHylTOC_v.TextSize=12 uWvbLTHylTOC_v.TextXAlignment=Enum.TextXAlignment.Left uWvbLTHylTOC_v.Parent=FlUhLySM1O2 local ln0OYPe3UUDkD=Instance.new(p974MU9NW7M[1](2708294))ln0OYPe3UUDkD.Size=UDim2.new(1,0,0,20)ln0OYPe3UUDkD.Position=UDim2.new(0,0,0,17)ln0OYPe3UUDkD.BackgroundColor3=Color3.fromRGB(11,11,13)ln0OYPe3UUDkD.Text=p974MU9NW7M[1](1123712)ln0OYPe3UUDkD.AutoButtonColor=false ln0OYPe3UUDkD.Parent=FlUhLySM1O2 NTMqxEo5zHi(ln0OYPe3UUDkD,2,h09eZ_Eeoyl8Oh.Theme.Border)local VwCvq02UgV=Instance.new(p974MU9NW7M[1](460697))VwCvq02UgV.Size=UDim2.new(1,-12,1,0)VwCvq02UgV.Position=UDim2.new(0,6,0,0)VwCvq02UgV.BackgroundTransparency=1 VwCvq02UgV.Text=tostring(WeT9wfXotqfL5[P8MgS0qZopnS4v])VwCvq02UgV.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive VwCvq02UgV.Font=h09eZ_Eeoyl8Oh.Theme.Font VwCvq02UgV.TextSize=12 VwCvq02UgV.TextXAlignment=Enum.TextXAlignment.Left VwCvq02UgV.Parent=ln0OYPe3UUDkD ln0OYPe3UUDkD.MouseButton1Click:Connect(function()P8MgS0qZopnS4v=(P8MgS0qZopnS4v%#WeT9wfXotqfL5)+1 local Bn5vY9Igxi=WeT9wfXotqfL5[P8MgS0qZopnS4v]VwCvq02UgV.Text=tostring(Bn5vY9Igxi)h09eZ_Eeoyl8Oh.Flags[t69wGeDou78K]=Bn5vY9Igxi if IG8tG3gx_zW.Callback then IG8tG3gx_zW.Callback(Bn5vY9Igxi)end end)end function VihPRnZquxVNr:Slider(SHMCfwUC1QteBB)SHMCfwUC1QteBB=UpM9xByc5EPHlt(SHMCfwUC1QteBB)local YoL4B_hJRNkr7=SHMCfwUC1QteBB.Flag or SHMCfwUC1QteBB.Title or p974MU9NW7M[1](13925616)local RYjn9zwIA=SHMCfwUC1QteBB.Min or 0 local ij7LHMxRdGD=SHMCfwUC1QteBB.Max or 100 local WTrhJO1NlXQQ=SHMCfwUC1QteBB.Symbol or p974MU9NW7M[1](1123712)local LaKbYnBogM8=math.clamp(SHMCfwUC1QteBB.Default or RYjn9zwIA,RYjn9zwIA,ij7LHMxRdGD)h09eZ_Eeoyl8Oh.Flags[YoL4B_hJRNkr7]=LaKbYnBogM8 local LdbiINJkrvY=Instance.new(p974MU9NW7M[1](2337027))LdbiINJkrvY.Size=UDim2.new(1,0,0,30)LdbiINJkrvY.BackgroundTransparency=1 LdbiINJkrvY.Parent=QYUNcgQVF local KfeMJiKsfJDOQ=Instance.new(p974MU9NW7M[1](460697))KfeMJiKsfJDOQ.Size=UDim2.new(1,0,0,15)KfeMJiKsfJDOQ.BackgroundTransparency=1 KfeMJiKsfJDOQ.Text=SHMCfwUC1QteBB.Title or p974MU9NW7M[1](4301597)KfeMJiKsfJDOQ.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive KfeMJiKsfJDOQ.Font=h09eZ_Eeoyl8Oh.Theme.Font KfeMJiKsfJDOQ.TextSize=12 KfeMJiKsfJDOQ.TextXAlignment=Enum.TextXAlignment.Left KfeMJiKsfJDOQ.Parent=LdbiINJkrvY local VeooJz0J7=Instance.new(p974MU9NW7M[1](2708294))VeooJz0J7.Size=UDim2.new(1,0,0,8)VeooJz0J7.Position=UDim2.new(0,0,0,19)VeooJz0J7.BackgroundColor3=Color3.fromRGB(10,10,12)VeooJz0J7.Text=p974MU9NW7M[1](1123712)VeooJz0J7.AutoButtonColor=false VeooJz0J7.Parent=LdbiINJkrvY NTMqxEo5zHi(VeooJz0J7,2,h09eZ_Eeoyl8Oh.Theme.Border)local UTT03HRwLSvqB=Instance.new(p974MU9NW7M[1](2337027))UTT03HRwLSvqB.Size=UDim2.new((LaKbYnBogM8-RYjn9zwIA)/(ij7LHMxRdGD-RYjn9zwIA),0,1,0)UTT03HRwLSvqB.BackgroundColor3=Color3.fromRGB(145,150,175)UTT03HRwLSvqB.BorderSizePixel=0 UTT03HRwLSvqB.Parent=VeooJz0J7 NTMqxEo5zHi(UTT03HRwLSvqB,2)local ZzsA6zmbr6sN=Instance.new(p974MU9NW7M[1](460697))ZzsA6zmbr6sN.Size=UDim2.new(1,0,1,0)ZzsA6zmbr6sN.BackgroundTransparency=1 ZzsA6zmbr6sN.Text=tostring(LaKbYnBogM8)..WTrhJO1NlXQQ ZzsA6zmbr6sN.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive ZzsA6zmbr6sN.Font=h09eZ_Eeoyl8Oh.Theme.Font ZzsA6zmbr6sN.TextSize=11 ZzsA6zmbr6sN.Parent=VeooJz0J7 local OCVLT1aiv=false local function WmNfw4f0REMgyr(m0S22yuI4g)local az8twiXC3e=math.clamp((m0S22yuI4g.Position.X-VeooJz0J7.AbsolutePosition.X)/VeooJz0J7.AbsoluteSize.X,0,1)local wEDvawRDmEDRk=RYjn9zwIA+(ij7LHMxRdGD-RYjn9zwIA)*az8twiXC3e local zLuhSnrhdir=10^(SHMCfwUC1QteBB.Decimals or 0)LaKbYnBogM8=math.floor(wEDvawRDmEDRk*zLuhSnrhdir+0.5)/zLuhSnrhdir UTT03HRwLSvqB.Size=UDim2.new(az8twiXC3e,0,1,0)ZzsA6zmbr6sN.Text=tostring(LaKbYnBogM8)..WTrhJO1NlXQQ h09eZ_Eeoyl8Oh.Flags[YoL4B_hJRNkr7]=LaKbYnBogM8 if SHMCfwUC1QteBB.Callback then SHMCfwUC1QteBB.Callback(LaKbYnBogM8)end end VeooJz0J7.InputBegan:Connect(function(hsBTCLifk97l)if hsBTCLifk97l.UserInputType==Enum.UserInputType.MouseButton1 then OCVLT1aiv=true WmNfw4f0REMgyr(hsBTCLifk97l)end end)izA1SOWmh.InputEnded:Connect(function(aDWiHDauCH)if aDWiHDauCH.UserInputType==Enum.UserInputType.MouseButton1 then OCVLT1aiv=false end end)izA1SOWmh.InputChanged:Connect(function(HdxrwCcRRNc2)if OCVLT1aiv and HdxrwCcRRNc2.UserInputType==Enum.UserInputType.MouseMovement then WmNfw4f0REMgyr(HdxrwCcRRNc2)end end)end function VihPRnZquxVNr:Button(rsxanUiWlp8X)rsxanUiWlp8X=UpM9xByc5EPHlt(rsxanUiWlp8X)local Vtor8cA2O=Instance.new(p974MU9NW7M[1](2708294))Vtor8cA2O.Size=UDim2.new(1,0,0,22)Vtor8cA2O.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.ElementBg Vtor8cA2O.Text=rsxanUiWlp8X.Title or p974MU9NW7M[1](14808436)Vtor8cA2O.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive Vtor8cA2O.Font=h09eZ_Eeoyl8Oh.Theme.Font Vtor8cA2O.TextSize=12 Vtor8cA2O.Parent=QYUNcgQVF NTMqxEo5zHi(Vtor8cA2O,2,h09eZ_Eeoyl8Oh.Theme.Border)Vtor8cA2O.MouseButton1Click:Connect(function()if rsxanUiWlp8X.Callback then rsxanUiWlp8X.Callback()end end)end function VihPRnZquxVNr:Label(uvbE2HC6omnE)uvbE2HC6omnE=UpM9xByc5EPHlt(uvbE2HC6omnE)local K_e66fOk=uvbE2HC6omnE.Flag or uvbE2HC6omnE.Title or p974MU9NW7M[1](5571986)local UV9YRk6Z=Instance.new(p974MU9NW7M[1](2337027))UV9YRk6Z.Size=UDim2.new(1,0,0,18)UV9YRk6Z.BackgroundTransparency=1 UV9YRk6Z.Parent=QYUNcgQVF local Xmj03SyHxsGGE=Instance.new(p974MU9NW7M[1](460697))Xmj03SyHxsGGE.Size=UDim2.new(1,-60,1,0)Xmj03SyHxsGGE.BackgroundTransparency=1 Xmj03SyHxsGGE.Text=uvbE2HC6omnE.Title or p974MU9NW7M[1](5571986)Xmj03SyHxsGGE.TextColor3=uvbE2HC6omnE.Color or h09eZ_Eeoyl8Oh.Theme.TextInactive Xmj03SyHxsGGE.Font=h09eZ_Eeoyl8Oh.Theme.Font Xmj03SyHxsGGE.TextSize=13 Xmj03SyHxsGGE.TextXAlignment=Enum.TextXAlignment.Left Xmj03SyHxsGGE.Parent=UV9YRk6Z local mAh6mH6QqR=Instance.new(p974MU9NW7M[1](2337027))mAh6mH6QqR.Size=UDim2.new(0,60,1,0)mAh6mH6QqR.Position=UDim2.new(1,-60,0,0)mAh6mH6QqR.BackgroundTransparency=1 mAh6mH6QqR.Parent=UV9YRk6Z local N6MOKA7v=Instance.new(p974MU9NW7M[1](15920218))N6MOKA7v.FillDirection=Enum.FillDirection.Horizontal N6MOKA7v.HorizontalAlignment=Enum.HorizontalAlignment.Right N6MOKA7v.VerticalAlignment=Enum.VerticalAlignment.Center N6MOKA7v.Padding=UDim.new(0,6)N6MOKA7v.Parent=mAh6mH6QqR local oKNazNRvvNz={}function oKNazNRvvNz:Set(kc3HUGt5E,PQc9p1Um)Xmj03SyHxsGGE.Text=tostring(kc3HUGt5E)if PQc9p1Um then Xmj03SyHxsGGE.TextColor3=PQc9p1Um end end PDwFPmNl(oKNazNRvvNz,mAh6mH6QqR,K_e66fOk)return oKNazNRvvNz end VihPRnZquxVNr.Text=VihPRnZquxVNr.Label return VihPRnZquxVNr end function h09eZ_Eeoyl8Oh.Window(E8zBhK8c8,zRu6Y5Kach)local yHFbq5qhtY={Tabs={},ActiveTab=nil,Visible=true}h09eZ_Eeoyl8Oh.CurrentWindow=yHFbq5qhtY local TQk5RaPnM=zRu6Y5Kach or Vector2.new(530,445)local r3BSpH6u5ZBf=Instance.new(p974MU9NW7M[1](2337027))r3BSpH6u5ZBf.Name=p974MU9NW7M[1](159961E2)r3BSpH6u5ZBf.Size=UDim2.new(0,TQk5RaPnM.X,0,TQk5RaPnM.Y)r3BSpH6u5ZBf.Position=UDim2.new(0.5,-TQk5RaPnM.X/2,0.5,-TQk5RaPnM.Y/2)r3BSpH6u5ZBf.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.Background r3BSpH6u5ZBf.BorderSizePixel=0 r3BSpH6u5ZBf.Parent=DUsJwRmdpb3o NTMqxEo5zHi(r3BSpH6u5ZBf,6,h09eZ_Eeoyl8Oh.Theme.Border)izA1SOWmh.InputBegan:Connect(function(GbubFV0E,tSAtdxSCA)if not tSAtdxSCA and GbubFV0E.KeyCode==h09eZ_Eeoyl8Oh.ToggleKey then yHFbq5qhtY.Visible=not yHFbq5qhtY.Visible r3BSpH6u5ZBf.Visible=yHFbq5qhtY.Visible end end)local c9qRQqqGl=Instance.new(p974MU9NW7M[1](2337027))c9qRQqqGl.Name=p974MU9NW7M[1](4859775)c9qRQqqGl.Size=UDim2.new(1,0,0,32)c9qRQqqGl.BackgroundTransparency=1 c9qRQqqGl.Parent=r3BSpH6u5ZBf aDkhYLvm(c9qRQqqGl,r3BSpH6u5ZBf)local h1v45RUyvX4oSc=Instance.new(p974MU9NW7M[1](2337027))h1v45RUyvX4oSc.Size=UDim2.new(0,20,0,18)h1v45RUyvX4oSc.Position=UDim2.new(0,10,0.5,-9)h1v45RUyvX4oSc.BackgroundColor3=Color3.fromRGB(18,18,22)h1v45RUyvX4oSc.ClipsDescendants=true h1v45RUyvX4oSc.Parent=c9qRQqqGl NTMqxEo5zHi(h1v45RUyvX4oSc,3,h09eZ_Eeoyl8Oh.Theme.Border)local ySWyBtIop=BjZMU4V0YH6G7X()if ySWyBtIop then local jbqKvHqd2hnX=Instance.new(p974MU9NW7M[1](5305362))jbqKvHqd2hnX.Size=UDim2.new(1,0,1,0)jbqKvHqd2hnX.BackgroundTransparency=1 jbqKvHqd2hnX.Image=ySWyBtIop jbqKvHqd2hnX.ScaleType=Enum.ScaleType.Fit jbqKvHqd2hnX.Parent=h1v45RUyvX4oSc else local GWh8O_N_=Instance.new(p974MU9NW7M[1](460697))GWh8O_N_.Size=UDim2.new(1,0,1,0)GWh8O_N_.BackgroundTransparency=1 GWh8O_N_.RichText=true GWh8O_N_.Text=p974MU9NW7M[1](13801370)GWh8O_N_.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive GWh8O_N_.Font=h09eZ_Eeoyl8Oh.Theme.FontBold GWh8O_N_.TextSize=13 GWh8O_N_.Parent=h1v45RUyvX4oSc end local K1oQ36ezyF9l=Instance.new(p974MU9NW7M[1](460697))K1oQ36ezyF9l.Size=UDim2.new(0,160,1,0)K1oQ36ezyF9l.Position=UDim2.new(0,36,0,0)K1oQ36ezyF9l.BackgroundTransparency=1 K1oQ36ezyF9l.RichText=true local lsil1mGj,WbM0lvLt26CtAo=string.match(E8zBhK8c8 or p974MU9NW7M[1](4622007),p974MU9NW7M[1](15260043))if lsil1mGj and WbM0lvLt26CtAo then K1oQ36ezyF9l.Text=string.format(p974MU9NW7M[1](6189587),lsil1mGj,WbM0lvLt26CtAo)else K1oQ36ezyF9l.Text=E8zBhK8c8 or p974MU9NW7M[1](4622007)end K1oQ36ezyF9l.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive K1oQ36ezyF9l.Font=h09eZ_Eeoyl8Oh.Theme.Font K1oQ36ezyF9l.TextSize=13 K1oQ36ezyF9l.TextXAlignment=Enum.TextXAlignment.Left K1oQ36ezyF9l.Parent=c9qRQqqGl local hQu2XhiyEko2=Instance.new(p974MU9NW7M[1](2337027))hQu2XhiyEko2.Size=UDim2.new(0,280,1,0)hQu2XhiyEko2.Position=UDim2.new(1,-290,0,0)hQu2XhiyEko2.BackgroundTransparency=1 hQu2XhiyEko2.Parent=c9qRQqqGl local pYU2KYH6VmLn2G=Instance.new(p974MU9NW7M[1](15920218))pYU2KYH6VmLn2G.FillDirection=Enum.FillDirection.Horizontal pYU2KYH6VmLn2G.HorizontalAlignment=Enum.HorizontalAlignment.Right pYU2KYH6VmLn2G.VerticalAlignment=Enum.VerticalAlignment.Center pYU2KYH6VmLn2G.Padding=UDim.new(0,14)pYU2KYH6VmLn2G.Parent=hQu2XhiyEko2 local sbeEJSVSFDbATS=Instance.new(p974MU9NW7M[1](2337027))sbeEJSVSFDbATS.Size=UDim2.new(1,0,0,1)sbeEJSVSFDbATS.Position=UDim2.new(0,0,0,32)sbeEJSVSFDbATS.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.Border sbeEJSVSFDbATS.BorderSizePixel=0 sbeEJSVSFDbATS.Parent=r3BSpH6u5ZBf local _sA_uJILqA=Instance.new(p974MU9NW7M[1](2337027))_sA_uJILqA.Size=UDim2.new(1,-24,0,26)_sA_uJILqA.Position=UDim2.new(0,12,0,33)_sA_uJILqA.BackgroundTransparency=1 _sA_uJILqA.Parent=r3BSpH6u5ZBf local llQcJPwTr2XB1m=Instance.new(p974MU9NW7M[1](15920218))llQcJPwTr2XB1m.FillDirection=Enum.FillDirection.Horizontal llQcJPwTr2XB1m.VerticalAlignment=Enum.VerticalAlignment.Center llQcJPwTr2XB1m.Padding=UDim.new(0,14)llQcJPwTr2XB1m.Parent=_sA_uJILqA local WiqirL9W_9P=Instance.new(p974MU9NW7M[1](2337027))WiqirL9W_9P.Size=UDim2.new(1,-24,1,-72)WiqirL9W_9P.Position=UDim2.new(0,12,0,62)WiqirL9W_9P.BackgroundTransparency=1 WiqirL9W_9P.Parent=r3BSpH6u5ZBf local kwpoVN7wQFT=Instance.new(p974MU9NW7M[1](2337027))kwpoVN7wQFT.Size=UDim2.new(0,150,0,24)kwpoVN7wQFT.Position=UDim2.new(0,15,0,15)kwpoVN7wQFT.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.Background kwpoVN7wQFT.Visible=false kwpoVN7wQFT.Parent=DUsJwRmdpb3o NTMqxEo5zHi(kwpoVN7wQFT,4,h09eZ_Eeoyl8Oh.Theme.Border)local B0HmFZ4Fr=Instance.new(p974MU9NW7M[1](460697))B0HmFZ4Fr.Size=UDim2.new(1,-16,1,0)B0HmFZ4Fr.Position=UDim2.new(0,8,0,0)B0HmFZ4Fr.BackgroundTransparency=1 B0HmFZ4Fr.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive B0HmFZ4Fr.Font=h09eZ_Eeoyl8Oh.Theme.Font B0HmFZ4Fr.TextSize=12 B0HmFZ4Fr.TextXAlignment=Enum.TextXAlignment.Left B0HmFZ4Fr.Parent=kwpoVN7wQFT kwpoVN7wQFT.Name=p974MU9NW7M[1](7879538)function yHFbq5qhtY.Watermark(c1u66N8mCnR3kU)if not c1u66N8mCnR3kU or c1u66N8mCnR3kU==p974MU9NW7M[1](1123712)or c1u66N8mCnR3kU==false then kwpoVN7wQFT.Visible=false return end B0HmFZ4Fr.Text=tostring(c1u66N8mCnR3kU)kwpoVN7wQFT.Size=UDim2.new(0,B0HmFZ4Fr.TextBounds.X+20,0,24)kwpoVN7wQFT.Visible=true end function yHFbq5qhtY.SendNotification(HQ1BSoXDCp670B,g7GemsFIpyrLB,vl4t3yhWpNLy)local FMfxt2sNluH=Instance.new(p974MU9NW7M[1](2337027))FMfxt2sNluH.Size=UDim2.new(1,0,0,36)FMfxt2sNluH.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.Background FMfxt2sNluH.Parent=QyHGYNe0 NTMqxEo5zHi(FMfxt2sNluH,4,h09eZ_Eeoyl8Oh.Theme.Border)local YcxMruFM_tAy=Instance.new(p974MU9NW7M[1](2337027))YcxMruFM_tAy.Size=UDim2.new(0,2,1,0)YcxMruFM_tAy.BorderSizePixel=0 YcxMruFM_tAy.BackgroundColor3=(HQ1BSoXDCp670B==p974MU9NW7M[1](16292512)and h09eZ_Eeoyl8Oh.Theme.Accent[2])or(HQ1BSoXDCp670B==p974MU9NW7M[1](12677161)and h09eZ_Eeoyl8Oh.Theme.Accent[3])or h09eZ_Eeoyl8Oh.Theme.Accent[1]YcxMruFM_tAy.Parent=FMfxt2sNluH local R7TMUi7pvLTXV=Instance.new(p974MU9NW7M[1](460697))R7TMUi7pvLTXV.Size=UDim2.new(1,-16,1,0)R7TMUi7pvLTXV.Position=UDim2.new(0,10,0,0)R7TMUi7pvLTXV.BackgroundTransparency=1 R7TMUi7pvLTXV.Text=g7GemsFIpyrLB R7TMUi7pvLTXV.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive R7TMUi7pvLTXV.Font=h09eZ_Eeoyl8Oh.Theme.Font R7TMUi7pvLTXV.TextSize=12 R7TMUi7pvLTXV.TextWrapped=true R7TMUi7pvLTXV.TextXAlignment=Enum.TextXAlignment.Left R7TMUi7pvLTXV.Parent=FMfxt2sNluH task.delay(vl4t3yhWpNLy or 4,function()if FMfxt2sNluH and FMfxt2sNluH.Parent then FMfxt2sNluH:Destroy()end end)end function yHFbq5qhtY.ToggleAnime()end function yHFbq5qhtY:SwitchTab(wrheWj3BJoKU)for FvoeXOyqipJfzG,YI3vHTv1QIre in ipairs(yHFbq5qhtY.Tabs)do YI3vHTv1QIre.Page.Visible=false YI3vHTv1QIre.Button.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive YI3vHTv1QIre.Underline.Visible=false for cDX5aq_0t,_pjs3sohPSyF94 in ipairs(YI3vHTv1QIre.SubTabs)do _pjs3sohPSyF94.Button.Visible=false end end wrheWj3BJoKU.Page.Visible=true wrheWj3BJoKU.Button.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive wrheWj3BJoKU.Underline.Visible=true for OFzfqnOd,S43YhiOZMm0w in ipairs(wrheWj3BJoKU.SubTabs)do S43YhiOZMm0w.Button.Visible=true end yHFbq5qhtY.ActiveTab=wrheWj3BJoKU h09eZ_Eeoyl8Oh.CurrentTab=wrheWj3BJoKU end function yHFbq5qhtY:Tab(WLIwBBJsN,M5K8455co_rtHJ)local WXU2yIP6asT={SubTabs={},SubTabMap={},ActiveSubTab=nil}local oZ376EF_iW=Instance.new(p974MU9NW7M[1](2708294))oZ376EF_iW.Name=WLIwBBJsN oZ376EF_iW.AutomaticSize=Enum.AutomaticSize.X oZ376EF_iW.Size=UDim2.new(0,0,1,0)oZ376EF_iW.BackgroundTransparency=1 oZ376EF_iW.Text=WLIwBBJsN oZ376EF_iW.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive oZ376EF_iW.Font=h09eZ_Eeoyl8Oh.Theme.Font oZ376EF_iW.TextSize=13 oZ376EF_iW.Parent=hQu2XhiyEko2 local N4P6KQGhMeW_A=Instance.new(p974MU9NW7M[1](2337027))N4P6KQGhMeW_A.Size=UDim2.new(1,0,0,2)N4P6KQGhMeW_A.Position=UDim2.new(0,0,1,-6)N4P6KQGhMeW_A.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.Accent[1]N4P6KQGhMeW_A.BorderSizePixel=0 N4P6KQGhMeW_A.Visible=false N4P6KQGhMeW_A.Parent=oZ376EF_iW local MSBUpEN7V=Instance.new(p974MU9NW7M[1](2337027))MSBUpEN7V.Size=UDim2.new(1,0,1,0)MSBUpEN7V.BackgroundTransparency=1 MSBUpEN7V.Visible=false MSBUpEN7V.Parent=WiqirL9W_9P function WXU2yIP6asT:SwitchSubTab(S6TJGJaXR0)for EJcKwm9OO,xYeO7CMwW9 in ipairs(WXU2yIP6asT.SubTabs)do xYeO7CMwW9.SubPage.Visible=false xYeO7CMwW9.Button.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive xYeO7CMwW9.Line.Visible=false end S6TJGJaXR0.SubPage.Visible=true S6TJGJaXR0.Button.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextActive S6TJGJaXR0.Line.Visible=true WXU2yIP6asT.ActiveSubTab=S6TJGJaXR0 h09eZ_Eeoyl8Oh.CurrentSubTab=S6TJGJaXR0 end function WXU2yIP6asT:SubTab(RPR5Vq9WNAe)local SC9JIch0eCx=string.lower(RPR5Vq9WNAe)if WXU2yIP6asT.SubTabMap[SC9JIch0eCx]then h09eZ_Eeoyl8Oh.CurrentSubTab=WXU2yIP6asT.SubTabMap[SC9JIch0eCx]return WXU2yIP6asT.SubTabMap[SC9JIch0eCx]end local IZbZZx9wAyKI3_={}local a35FokuIlxtdCj=Instance.new(p974MU9NW7M[1](2708294))a35FokuIlxtdCj.AutomaticSize=Enum.AutomaticSize.X a35FokuIlxtdCj.Size=UDim2.new(0,0,1,0)a35FokuIlxtdCj.BackgroundTransparency=1 a35FokuIlxtdCj.Text=RPR5Vq9WNAe a35FokuIlxtdCj.TextColor3=h09eZ_Eeoyl8Oh.Theme.TextInactive a35FokuIlxtdCj.Font=h09eZ_Eeoyl8Oh.Theme.Font a35FokuIlxtdCj.TextSize=13 a35FokuIlxtdCj.Visible=(yHFbq5qhtY.ActiveTab==WXU2yIP6asT)a35FokuIlxtdCj.Parent=_sA_uJILqA local zXWJ4vG63so=Instance.new(p974MU9NW7M[1](2337027))zXWJ4vG63so.Size=UDim2.new(1,0,0,2)zXWJ4vG63so.Position=UDim2.new(0,0,1,-2)zXWJ4vG63so.BackgroundColor3=h09eZ_Eeoyl8Oh.Theme.Accent[1]zXWJ4vG63so.BorderSizePixel=0 zXWJ4vG63so.Visible=false zXWJ4vG63so.Parent=a35FokuIlxtdCj local gY1glCpX5pT4nY=Instance.new(p974MU9NW7M[1](2337027))gY1glCpX5pT4nY.Name=RPR5Vq9WNAe..p974MU9NW7M[1](6794440)gY1glCpX5pT4nY.Size=UDim2.new(1,0,1,0)gY1glCpX5pT4nY.BackgroundTransparency=1 gY1glCpX5pT4nY.Visible=false gY1glCpX5pT4nY.Parent=MSBUpEN7V local TLMNsxyUga9=Instance.new(p974MU9NW7M[1](127285E2))TLMNsxyUga9.Size=UDim2.new(0.5,-6,1,0)TLMNsxyUga9.BackgroundTransparency=1 TLMNsxyUga9.BorderSizePixel=0 TLMNsxyUga9.ScrollBarThickness=0 TLMNsxyUga9.AutomaticCanvasSize=Enum.AutomaticSize.Y TLMNsxyUga9.CanvasSize=UDim2.new(0,0,0,0)TLMNsxyUga9.Parent=gY1glCpX5pT4nY local jneJBsfzmiLaX=Instance.new(p974MU9NW7M[1](15920218))jneJBsfzmiLaX.SortOrder=Enum.SortOrder.LayoutOrder jneJBsfzmiLaX.Padding=UDim.new(0,10)jneJBsfzmiLaX.Parent=TLMNsxyUga9 local nY4C3xR0=Instance.new(p974MU9NW7M[1](127285E2))nY4C3xR0.Size=UDim2.new(0.5,-6,1,0)nY4C3xR0.Position=UDim2.new(0.5,6,0,0)nY4C3xR0.BackgroundTransparency=1 nY4C3xR0.BorderSizePixel=0 nY4C3xR0.ScrollBarThickness=0 nY4C3xR0.AutomaticCanvasSize=Enum.AutomaticSize.Y nY4C3xR0.CanvasSize=UDim2.new(0,0,0,0)nY4C3xR0.Parent=gY1glCpX5pT4nY local stw5wulciNto=Instance.new(p974MU9NW7M[1](15920218))stw5wulciNto.SortOrder=Enum.SortOrder.LayoutOrder stw5wulciNto.Padding=UDim.new(0,10)stw5wulciNto.Parent=nY4C3xR0 IZbZZx9wAyKI3_.Button=a35FokuIlxtdCj IZbZZx9wAyKI3_.Line=zXWJ4vG63so IZbZZx9wAyKI3_.SubPage=gY1glCpX5pT4nY function IZbZZx9wAyKI3_:Section(tb4q1ZC7,XJlQ1mLc)local rtZ_7UCg9wRQ=(string.lower(tostring(XJlQ1mLc))==p974MU9NW7M[1](5570786))and nY4C3xR0 or TLMNsxyUga9 local kdUFYwgFNtOg=sqvRP91EBk92(rtZ_7UCg9wRQ,tb4q1ZC7)h09eZ_Eeoyl8Oh.CurrentSection=kdUFYwgFNtOg return kdUFYwgFNtOg end a35FokuIlxtdCj.MouseButton1Click:Connect(function()WXU2yIP6asT:SwitchSubTab(IZbZZx9wAyKI3_)end)table.insert(WXU2yIP6asT.SubTabs,IZbZZx9wAyKI3_)WXU2yIP6asT.SubTabMap[SC9JIch0eCx]=IZbZZx9wAyKI3_ if#WXU2yIP6asT.SubTabs==1 then WXU2yIP6asT:SwitchSubTab(IZbZZx9wAyKI3_)end return IZbZZx9wAyKI3_ end local SPbGQbYZlnBWk=M5K8455co_rtHJ or(#yHFbq5qhtY.Tabs==0 and{p974MU9NW7M[1](2712609),p974MU9NW7M[1](11351757)}or{WLIwBBJsN})for DSmRSc91p4AEc,wYoaig8NPK3L8 in ipairs(SPbGQbYZlnBWk)do WXU2yIP6asT:SubTab(wYoaig8NPK3L8)end WXU2yIP6asT.Button=oZ376EF_iW WXU2yIP6asT.Underline=N4P6KQGhMeW_A WXU2yIP6asT.Page=MSBUpEN7V oZ376EF_iW.MouseButton1Click:Connect(function()yHFbq5qhtY:SwitchTab(WXU2yIP6asT)end)function WXU2yIP6asT:Section(CKuGVA8Mp9mhVU,DbOqpcWqAUq,mzpmsM3Ob5c)local NBegwEs6WMpu1=mzpmsM3Ob5c and WXU2yIP6asT:SubTab(mzpmsM3Ob5c)or WXU2yIP6asT.SubTabs[1]local tbHRRB2LWt_nI=NBegwEs6WMpu1:Section(CKuGVA8Mp9mhVU,DbOqpcWqAUq)h09eZ_Eeoyl8Oh.CurrentSection=tbHRRB2LWt_nI return tbHRRB2LWt_nI end table.insert(yHFbq5qhtY.Tabs,WXU2yIP6asT)if#yHFbq5qhtY.Tabs==1 then yHFbq5qhtY:SwitchTab(WXU2yIP6asT)end h09eZ_Eeoyl8Oh.CurrentTab=WXU2yIP6asT h09eZ_Eeoyl8Oh.CurrentSubTab=WXU2yIP6asT.SubTabs[1]return WXU2yIP6asT end function yHFbq5qhtY:AddSettingsTab()local gEXNHZcbxs1=yHFbq5qhtY:Tab(p974MU9NW7M[1](16242293),{p974MU9NW7M[1](2406945)})local jaV0eZ_Y64rGZ=gEXNHZcbxs1:Section(p974MU9NW7M[1](7628793),p974MU9NW7M[1](3145662))jaV0eZ_Y64rGZ:Button({Title=p974MU9NW7M[1](9452628),Callback=function()for CRfHqWKKn_,aOozITPaCjdSgT in pairs(h09eZ_Eeoyl8Oh.Flags)do print(CRfHqWKKn_,p974MU9NW7M[1](11814782),tostring(aOozITPaCjdSgT))end end})end return yHFbq5qhtY end local function QsQHSc780Z()if not h09eZ_Eeoyl8Oh.CurrentWindow then h09eZ_Eeoyl8Oh.create(p974MU9NW7M[1](4622007))end if not h09eZ_Eeoyl8Oh.CurrentTab then h09eZ_Eeoyl8Oh.tab(p974MU9NW7M[1](9160529),{p974MU9NW7M[1](2712609),p974MU9NW7M[1](11351757)})end if not h09eZ_Eeoyl8Oh.CurrentSection then h09eZ_Eeoyl8Oh.section(p974MU9NW7M[1](7797289),p974MU9NW7M[1](3145662))end return h09eZ_Eeoyl8Oh.CurrentSection end function h09eZ_Eeoyl8Oh.create(qqqYBwiod_q4,f1ZqhsKt8rm)local X0R9CSqPev=p974MU9NW7M[1](7505154)local Y1M6rdgshB=p974MU9NW7M[1](7997709)local ngGa6o9UDqFN=p974MU9NW7M[1](10944344)local xseBXDGLoKuIx=p974MU9NW7M[1](115736E2)local rimB5Ko5QEz=p974MU9NW7M[1](1378722)local kQeY1_RD1Og=p974MU9NW7M[1](504776)if isfile and writefile and not isfile(X0R9CSqPev)then pcall(function()writefile(X0R9CSqPev,game:HttpGet(Y1M6rdgshB))end)end if isfile and writefile and not isfile(ngGa6o9UDqFN)then pcall(function()writefile(ngGa6o9UDqFN,game:HttpGet(xseBXDGLoKuIx))end)end if isfile and writefile and not isfile(rimB5Ko5QEz)then pcall(function()writefile(X0R9CSqPev,game:HttpGet(kQeY1_RD1Og))end)end local pexNyOYkcBJja=Instance.new(p974MU9NW7M[1](4644024))pexNyOYkcBJja.Name=p974MU9NW7M[1](1719502)pexNyOYkcBJja.Volume=1 pexNyOYkcBJja.Looped=false pexNyOYkcBJja.Parent=ejpXje7o local oUyHeiS45mj=math.random(1,3)if QhJXDPlRZBN and isfile and isfile(X0R9CSqPev)and isfile(ngGa6o9UDqFN)and isfile(rimB5Ko5QEz)then if oUyHeiS45mj==1 then pexNyOYkcBJja.SoundId=QhJXDPlRZBN(X0R9CSqPev)end if oUyHeiS45mj==2 then pexNyOYkcBJja.SoundId=QhJXDPlRZBN(ngGa6o9UDqFN)end if oUyHeiS45mj==3 then pexNyOYkcBJja.SoundId=QhJXDPlRZBN(rimB5Ko5QEz)end end pexNyOYkcBJja:Play()h09eZ_Eeoyl8Oh.intro(5)return h09eZ_Eeoyl8Oh.Window(qqqYBwiod_q4 or p974MU9NW7M[1](4622007),f1ZqhsKt8rm or Vector2.new(530,445))end function h09eZ_Eeoyl8Oh.watermark(FuWOyN76Wp)if h09eZ_Eeoyl8Oh.CurrentWindow then h09eZ_Eeoyl8Oh.CurrentWindow.Watermark(FuWOyN76Wp)end end function h09eZ_Eeoyl8Oh.notify(Be0LoIdv,Tt6sZcCuCNy,Z1RgQmCUIjc94Q)if h09eZ_Eeoyl8Oh.CurrentWindow then h09eZ_Eeoyl8Oh.CurrentWindow.SendNotification(Be0LoIdv,Tt6sZcCuCNy,Z1RgQmCUIjc94Q)end end function h09eZ_Eeoyl8Oh.tab(T9VOQfpReOAk8U,lrdH3ZPd2D)if not h09eZ_Eeoyl8Oh.CurrentWindow then h09eZ_Eeoyl8Oh.create()end return h09eZ_Eeoyl8Oh.CurrentWindow:Tab(T9VOQfpReOAk8U,lrdH3ZPd2D)end function h09eZ_Eeoyl8Oh.subtab(L0l1jMelZEmveE)if not h09eZ_Eeoyl8Oh.CurrentTab then h09eZ_Eeoyl8Oh.tab(p974MU9NW7M[1](9160529))end return h09eZ_Eeoyl8Oh.CurrentTab:SubTab(L0l1jMelZEmveE)end function h09eZ_Eeoyl8Oh.section(Qmgx5XsXvt,Gx60skd6Uvo,vxR7EGUb2V)if not h09eZ_Eeoyl8Oh.CurrentTab then h09eZ_Eeoyl8Oh.tab(p974MU9NW7M[1](9160529))end local oxz8FTK3RfM=h09eZ_Eeoyl8Oh.CurrentTab if vxR7EGUb2V and h09eZ_Eeoyl8Oh.CurrentWindow then local QY85CFuJe=string.lower(vxR7EGUb2V)for YmhX86ysSgt,yHMCMAWSQYP_bf in ipairs(h09eZ_Eeoyl8Oh.CurrentWindow.Tabs)do if yHMCMAWSQYP_bf.SubTabMap and yHMCMAWSQYP_bf.SubTabMap[QY85CFuJe]then oxz8FTK3RfM=yHMCMAWSQYP_bf break end end end return oxz8FTK3RfM:Section(Qmgx5XsXvt,Gx60skd6Uvo,vxR7EGUb2V)end function h09eZ_Eeoyl8Oh.toggle(CEZAWwfg)return QsQHSc780Z():Toggle(CEZAWwfg)end function h09eZ_Eeoyl8Oh.keybind(I75QlxgECa)return QsQHSc780Z():Keybind(I75QlxgECa)end function h09eZ_Eeoyl8Oh.bind(OqLlvMhV)return QsQHSc780Z():Bind(OqLlvMhV)end function h09eZ_Eeoyl8Oh.textbox(uLC9UrGsf)return QsQHSc780Z():Textbox(uLC9UrGsf)end function h09eZ_Eeoyl8Oh.slider(Fng3HcuAQ)return QsQHSc780Z():Slider(Fng3HcuAQ)end function h09eZ_Eeoyl8Oh.dropdown(gnOisnQe4dw)return QsQHSc780Z():Dropdown(gnOisnQe4dw)end function h09eZ_Eeoyl8Oh.colorpicker(RTixl1qhNJXrDS)return QsQHSc780Z():Colorpicker(RTixl1qhNJXrDS)end function h09eZ_Eeoyl8Oh.button(QAgn_TDe)return QsQHSc780Z():Button(QAgn_TDe)end function h09eZ_Eeoyl8Oh.label(KVubUJVZgXGlv)return QsQHSc780Z():Label(KVubUJVZgXGlv)end h09eZ_Eeoyl8Oh.text=h09eZ_Eeoyl8Oh.label if getgenv then getgenv().Library=h09eZ_Eeoyl8Oh getgenv().ui=h09eZ_Eeoyl8Oh end return h09eZ_Eeoyl8Oh
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local soundservice = game:GetService("SoundService")
+local getAsset = getcustomasset or getsynasset
+
+local LocalPlayer = Players.LocalPlayer
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+
+local GuiParent = (gethui and gethui()) or game:GetService("CoreGui") or PlayerGui
+if GuiParent:FindFirstChild("TickrateLibraryUI") then
+	GuiParent.TickrateLibraryUI:Destroy()
+end
+
+local ui = {
+	Flags = {},
+	CurrentWindow = nil,
+	CurrentTab = nil,
+	CurrentSubTab = nil,
+	CurrentSection = nil,
+	Theme = {
+		Background = Color3.fromRGB(11, 11, 13),
+		SectionBg = Color3.fromRGB(13, 13, 15),
+		ElementBg = Color3.fromRGB(17, 17, 20),
+		Border = Color3.fromRGB(32, 32, 36),
+		Accent = {
+			Color3.fromRGB(190, 200, 240),
+			Color3.fromRGB(220, 50, 50),
+			Color3.fromRGB(240, 150, 20),
+			Color3.fromRGB(165, 245, 175)
+		},
+		TextActive = Color3.fromRGB(230, 230, 235),
+		TextInactive = Color3.fromRGB(145, 145, 155),
+		TextDim = Color3.fromRGB(95, 95, 105),
+		Font = Enum.Font.BuilderSansMedium,
+		FontBold = Enum.Font.BuilderSansBold
+	},
+	ToggleKey = Enum.KeyCode.RightShift
+}
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "TickrateLibraryUI"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.Parent = GuiParent
+
+local function NormalizeOpts(opts)
+	if type(opts) == "string" then
+		return {Title = opts}
+	end
+	opts = opts or {}
+	opts.Title = opts.Title or opts.title or opts.Text or opts.text
+	opts.Flag = opts.Flag or opts.flag
+	if opts.Default == nil then opts.Default = opts.default end
+	opts.Callback = opts.Callback or opts.callback
+	opts.List = opts.List or opts.list
+	opts.Min = opts.Min or opts.min
+	opts.Max = opts.Max or opts.max
+	opts.Symbol = opts.Symbol or opts.symbol
+	opts.Color = opts.Color or opts.color
+	opts.Key = opts.Key or opts.key
+	opts.Placeholder = opts.Placeholder or opts.placeholder
+	return opts
+end
+
+local function GetTickrateLogo()
+	local fileName = "tickrate.wip.png"
+	local rawUrl = "https://raw.githubusercontent.com/sh5sui/tickrate.wip/main/tickrate.wip.png"
+	local getAsset = getcustomasset or getsynasset
+
+	if not getAsset then
+		return nil
+	end
+
+	local success, assetId = pcall(function()
+		if isfile and not isfile(fileName) then
+			local response = game:HttpGet(rawUrl)
+			if response and #response > 0 and writefile then
+				writefile(fileName, response)
+			end
+		end
+		return getAsset(fileName)
+	end)
+
+	if success and assetId then
+		return assetId
+	end
+	return nil
+end
+
+local function ApplyStyle(instance, radius, strokeColor)
+	if radius and radius > 0 then
+		local corner = Instance.new("UICorner")
+		corner.CornerRadius = UDim.new(0, radius)
+		corner.Parent = instance
+	end
+	if strokeColor then
+		local stroke = Instance.new("UIStroke")
+		stroke.Color = strokeColor
+		stroke.Thickness = 1
+		stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		stroke.Parent = instance
+		return stroke
+	end
+end
+
+local function MakeDraggable(topBar, targetFrame)
+	local dragging, dragInput, dragStart, startPos
+	topBar.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = targetFrame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	topBar.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement then
+			dragInput = input
+		end
+	end)
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			local delta = input.Position - dragStart
+			targetFrame.Position = UDim2.new(
+				startPos.X.Scale, startPos.X.Offset + delta.X,
+				startPos.Y.Scale, startPos.Y.Offset + delta.Y
+			)
+		end
+	end)
+end
+
+local NotifHolder = Instance.new("Frame")
+NotifHolder.Name = "Notifications"
+NotifHolder.Size = UDim2.new(0, 260, 1, -20)
+NotifHolder.Position = UDim2.new(1, -270, 0, 10)
+NotifHolder.BackgroundTransparency = 1
+NotifHolder.Parent = ScreenGui
+
+local NotifLayout = Instance.new("UIListLayout")
+NotifLayout.SortOrder = Enum.SortOrder.LayoutOrder
+NotifLayout.Padding = UDim.new(0, 6)
+NotifLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+NotifLayout.Parent = NotifHolder
+
+function ui.CreateLoader(duration)
+	local totalTime = duration or 5
+	local fadeTime = 1.2
+	local holdTime = math.max(0.5, totalTime - (fadeTime * 2))
+
+	local fileName = "tickrate.wip.full.png"
+	local rawUrl = "https://raw.githubusercontent.com/sh5sui/tickrate.wip/main/tickrate.wip.full.png"
+	local getAsset = getcustomasset or getsynasset
+	local assetId = nil
+
+	if getAsset then
+		pcall(function()
+			if isfile and not isfile(fileName) then
+				local response = game:HttpGet(rawUrl)
+				if response and #response > 0 and writefile then
+					writefile(fileName, response)
+				end
+			end
+			assetId = getAsset(fileName)
+		end)
+	end
+
+	local IntroImg = Instance.new("ImageLabel")
+	IntroImg.Name = "TickrateIntro"
+	IntroImg.Size = UDim2.new(0, 320, 0, 140)
+	IntroImg.Position = UDim2.new(0.5, 0, 0.5, 15)
+	IntroImg.AnchorPoint = Vector2.new(0.5, 0.5)
+	IntroImg.BackgroundTransparency = 1
+	IntroImg.Image = assetId or ""
+	IntroImg.ImageTransparency = 1
+	IntroImg.ScaleType = Enum.ScaleType.Fit
+	IntroImg.ZIndex = 100
+	IntroImg.Parent = ScreenGui
+
+	local fadeIn = TweenService:Create(
+		IntroImg,
+		TweenInfo.new(fadeTime, Enum.EasingStyle.Quart, Enum.EasingDirection.Out),
+		{ ImageTransparency = 0, Position = UDim2.new(0.5, 0, 0.5, 0) }
+	)
+	fadeIn:Play()
+	fadeIn.Completed:Wait()
+
+	task.wait(holdTime)
+
+	local fadeOut = TweenService:Create(
+		IntroImg,
+		TweenInfo.new(fadeTime, Enum.EasingStyle.Quart, Enum.EasingDirection.In),
+		{ ImageTransparency = 1, Position = UDim2.new(0.5, 0, 0.5, -15) }
+	)
+	fadeOut:Play()
+	fadeOut.Completed:Wait()
+
+	IntroImg:Destroy()
+end
+
+ui.intro = ui.CreateLoader
+
+local function CreateSectionInColumn(parentCol, secTitle)
+	local SectionObj = {}
+
+	local SecFrame = Instance.new("Frame")
+	SecFrame.Size = UDim2.new(1, -2, 0, 0)
+	SecFrame.AutomaticSize = Enum.AutomaticSize.Y
+	SecFrame.BackgroundColor3 = ui.Theme.SectionBg
+	SecFrame.Parent = parentCol
+	ApplyStyle(SecFrame, 4, ui.Theme.Border)
+
+	local SecPadding = Instance.new("UIPadding")
+	SecPadding.PaddingTop = UDim.new(0, 6)
+	SecPadding.PaddingBottom = UDim.new(0, 10)
+	SecPadding.PaddingLeft = UDim.new(0, 10)
+	SecPadding.PaddingRight = UDim.new(0, 10)
+	SecPadding.Parent = SecFrame
+
+	local SecLayout = Instance.new("UIListLayout")
+	SecLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	SecLayout.Padding = UDim.new(0, 6)
+	SecLayout.Parent = SecFrame
+
+	local HeaderLbl = Instance.new("TextLabel")
+	HeaderLbl.Size = UDim2.new(1, 0, 0, 18)
+	HeaderLbl.BackgroundTransparency = 1
+	HeaderLbl.Text = secTitle
+	HeaderLbl.TextColor3 = ui.Theme.TextInactive
+	HeaderLbl.Font = ui.Theme.Font
+	HeaderLbl.TextSize = 13
+	HeaderLbl.TextXAlignment = Enum.TextXAlignment.Center
+	HeaderLbl.Parent = SecFrame
+
+	local function AttachRowAddons(TargetObj, RightAddons, baseFlag, onTrigger)
+		function TargetObj:Colorpicker(cpOpts)
+			cpOpts = NormalizeOpts(cpOpts)
+			local cpFlag = cpOpts.Flag or (baseFlag .. "_Color")
+			local colorList = {
+				cpOpts.Color or ui.Theme.Accent[1],
+				Color3.fromRGB(255, 255, 255),
+				ui.Theme.Accent[2],
+				ui.Theme.Accent[3],
+				ui.Theme.Accent[4]
+			}
+			local colorIdx = 1
+			ui.Flags[cpFlag] = colorList[1]
+
+			local Swatch = Instance.new("TextButton")
+			Swatch.Size = UDim2.new(0, 18, 0, 10)
+			Swatch.BackgroundColor3 = colorList[1]
+			Swatch.Text = ""
+			Swatch.Parent = RightAddons
+			ApplyStyle(Swatch, 2, ui.Theme.Border)
+
+			Swatch.MouseButton1Click:Connect(function()
+				colorIdx = (colorIdx % #colorList) + 1
+				local nextCol = colorList[colorIdx]
+				Swatch.BackgroundColor3 = nextCol
+				ui.Flags[cpFlag] = nextCol
+				if cpOpts.Callback then
+					cpOpts.Callback(nextCol)
+				end
+			end)
+			return TargetObj
+		end
+
+		function TargetObj:Keybind(kbOpts)
+			kbOpts = NormalizeOpts(kbOpts)
+			local kbFlag = kbOpts.Flag or (baseFlag .. "_Key")
+			local currentKey = kbOpts.Key or kbOpts.Default or Enum.KeyCode.None
+			ui.Flags[kbFlag] = currentKey
+
+			local GearBtn = Instance.new("TextButton")
+			GearBtn.Size = UDim2.new(0, 16, 0, 16)
+			GearBtn.BackgroundTransparency = 1
+			GearBtn.Text = "⚙"
+			GearBtn.TextColor3 = ui.Theme.TextActive
+			GearBtn.TextSize = 13
+			GearBtn.Font = ui.Theme.FontBold
+			GearBtn.Parent = RightAddons
+
+			local binding = false
+			GearBtn.MouseButton1Click:Connect(function()
+				binding = true
+				GearBtn.Text = "..."
+			end)
+
+			UserInputService.InputBegan:Connect(function(input, gp)
+				if binding then
+					if input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode ~= Enum.KeyCode.Unknown then
+						currentKey = input.KeyCode
+					elseif input.UserInputType == Enum.UserInputType.MouseButton1
+						or input.UserInputType == Enum.UserInputType.MouseButton2 then
+						currentKey = input.UserInputType
+					end
+					ui.Flags[kbFlag] = currentKey
+					GearBtn.Text = "⚙"
+					binding = false
+					if kbOpts.Callback then
+						kbOpts.Callback(currentKey)
+					end
+				elseif not gp and (input.KeyCode == currentKey or input.UserInputType == currentKey) then
+					if onTrigger then
+						onTrigger(currentKey)
+					end
+				end
+			end)
+
+			return TargetObj
+		end
+	end
+
+	function SectionObj:Toggle(opts)
+		opts = NormalizeOpts(opts)
+		local flag = opts.Flag or opts.Title or "Toggle"
+		local state = opts.Default or false
+		ui.Flags[flag] = state
+
+		local Row = Instance.new("Frame")
+		Row.Size = UDim2.new(1, 0, 0, 18)
+		Row.BackgroundTransparency = 1
+		Row.Parent = SecFrame
+
+		local Box = Instance.new("TextButton")
+		Box.Size = UDim2.new(0, 12, 0, 12)
+		Box.Position = UDim2.new(0, 0, 0.5, -6)
+		Box.BackgroundColor3 = state and ui.Theme.Accent[1] or Color3.fromRGB(10, 10, 12)
+		Box.Text = ""
+		Box.AutoButtonColor = false
+		Box.Parent = Row
+		ApplyStyle(Box, 2, ui.Theme.Border)
+
+		local Title = Instance.new("TextButton")
+		Title.Size = UDim2.new(1, -60, 1, 0)
+		Title.Position = UDim2.new(0, 20, 0, 0)
+		Title.BackgroundTransparency = 1
+		Title.Text = opts.Title or "Toggle"
+		Title.TextColor3 = state and ui.Theme.TextActive or ui.Theme.TextInactive
+		Title.Font = ui.Theme.Font
+		Title.TextSize = 13
+		Title.TextXAlignment = Enum.TextXAlignment.Left
+		Title.Parent = Row
+
+		local RightAddons = Instance.new("Frame")
+		RightAddons.Size = UDim2.new(0, 60, 1, 0)
+		RightAddons.Position = UDim2.new(1, -60, 0, 0)
+		RightAddons.BackgroundTransparency = 1
+		RightAddons.Parent = Row
+
+		local AddonLayout = Instance.new("UIListLayout")
+		AddonLayout.FillDirection = Enum.FillDirection.Horizontal
+		AddonLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+		AddonLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+		AddonLayout.Padding = UDim.new(0, 6)
+		AddonLayout.Parent = RightAddons
+
+		local function SetState(newState)
+			state = newState
+			ui.Flags[flag] = state
+			Box.BackgroundColor3 = state and ui.Theme.Accent[1] or Color3.fromRGB(10, 10, 12)
+			Title.TextColor3 = state and ui.Theme.TextActive or ui.Theme.TextInactive
+			if opts.Callback then
+				opts.Callback(state)
+			end
+		end
+
+		Box.MouseButton1Click:Connect(function() SetState(not state) end)
+		Title.MouseButton1Click:Connect(function() SetState(not state) end)
+
+		local ToggleRet = {
+			Set = SetState
+		}
+		AttachRowAddons(ToggleRet, RightAddons, flag, function()
+			SetState(not state)
+		end)
+
+		return ToggleRet
+	end
+
+	function SectionObj:Keybind(opts)
+		opts = NormalizeOpts(opts)
+		local kbFlag = opts.Flag or opts.Title or "Keybind"
+		local currentKey = opts.Key or opts.Default or Enum.KeyCode.RightShift
+		ui.Flags[kbFlag] = currentKey
+
+		local Row = Instance.new("Frame")
+		Row.Size = UDim2.new(1, 0, 0, 18)
+		Row.BackgroundTransparency = 1
+		Row.Parent = SecFrame
+
+		local Lbl = Instance.new("TextLabel")
+		Lbl.Size = UDim2.new(1, -60, 1, 0)
+		Lbl.BackgroundTransparency = 1
+		Lbl.Text = opts.Title or "keybind"
+		Lbl.TextColor3 = ui.Theme.TextInactive
+		Lbl.Font = ui.Theme.Font
+		Lbl.TextSize = 13
+		Lbl.TextXAlignment = Enum.TextXAlignment.Left
+		Lbl.Parent = Row
+
+		local KeyBtn = Instance.new("TextButton")
+		KeyBtn.AutomaticSize = Enum.AutomaticSize.X
+		KeyBtn.Size = UDim2.new(0, 24, 0, 16)
+		KeyBtn.Position = UDim2.new(1, 0, 0.5, -8)
+		KeyBtn.AnchorPoint = Vector2.new(1, 0)
+		KeyBtn.BackgroundColor3 = Color3.fromRGB(11, 11, 13)
+		KeyBtn.Text = " " .. currentKey.Name .. " "
+		KeyBtn.TextColor3 = ui.Theme.TextActive
+		KeyBtn.Font = ui.Theme.Font
+		KeyBtn.TextSize = 11
+		KeyBtn.Parent = Row
+		ApplyStyle(KeyBtn, 2, ui.Theme.Border)
+
+		local binding = false
+		KeyBtn.MouseButton1Click:Connect(function()
+			binding = true
+			KeyBtn.Text = " ... "
+		end)
+
+		UserInputService.InputBegan:Connect(function(input, gp)
+			if binding then
+				if input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode ~= Enum.KeyCode.Unknown then
+					currentKey = input.KeyCode
+					ui.Flags[kbFlag] = currentKey
+					KeyBtn.Text = " " .. currentKey.Name .. " "
+					binding = false
+					if opts.Callback then
+						opts.Callback(currentKey)
+					end
+				end
+			end
+		end)
+	end
+
+function SectionObj:Bind(opts)
+		opts = NormalizeOpts(opts)
+		local flag = opts.Flag or opts.Title or "Bind"
+		local currentKey = opts.Key or opts.Default or Enum.KeyCode.None
+		ui.Flags[flag] = currentKey
+
+		local Row = Instance.new("Frame")
+		Row.Size = UDim2.new(1, 0, 0, 18)
+		Row.BackgroundTransparency = 1
+		Row.Parent = SecFrame
+
+		local Lbl = Instance.new("TextLabel")
+		Lbl.Size = UDim2.new(1, -60, 1, 0)
+		Lbl.BackgroundTransparency = 1
+		Lbl.Text = opts.Title or "bind"
+		Lbl.TextColor3 = ui.Theme.TextInactive
+		Lbl.Font = ui.Theme.Font
+		Lbl.TextSize = 13
+		Lbl.TextXAlignment = Enum.TextXAlignment.Left
+		Lbl.Parent = Row
+
+		local KeyBtn = Instance.new("TextButton")
+		KeyBtn.AutomaticSize = Enum.AutomaticSize.X
+		KeyBtn.Size = UDim2.new(0, 24, 0, 16)
+		KeyBtn.Position = UDim2.new(1, 0, 0.5, -8)
+		KeyBtn.AnchorPoint = Vector2.new(1, 0)
+		KeyBtn.BackgroundColor3 = Color3.fromRGB(11, 11, 13)
+		KeyBtn.Text = " " .. currentKey.Name .. " "
+		KeyBtn.TextColor3 = ui.Theme.TextActive
+		KeyBtn.Font = ui.Theme.Font
+		KeyBtn.TextSize = 11
+		KeyBtn.Parent = Row
+		ApplyStyle(KeyBtn, 2, ui.Theme.Border)
+
+		local binding = false
+		KeyBtn.MouseButton1Click:Connect(function()
+			binding = true
+			KeyBtn.Text = " ... "
+		end)
+
+		UserInputService.InputBegan:Connect(function(input, gp)
+			if binding then
+				if input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode ~= Enum.KeyCode.Unknown then
+					currentKey = input.KeyCode
+					ui.Flags[flag] = currentKey
+					KeyBtn.Text = " " .. currentKey.Name .. " "
+					binding = false
+				elseif input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.MouseButton2 then
+					currentKey = input.UserInputType
+					ui.Flags[flag] = currentKey
+					KeyBtn.Text = " " .. currentKey.Name .. " "
+					binding = false
+				end
+			elseif not gp then
+				-- Check against ui.Flags[flag] so dynamic rebinds work instantly
+				local boundKey = ui.Flags[flag]
+				if (input.KeyCode == boundKey or input.UserInputType == boundKey) then
+					if opts.Callback then
+						opts.Callback(boundKey)
+					end
+				end
+			end
+		end)
+	end
+
+	function SectionObj:Textbox(opts)
+		opts = NormalizeOpts(opts)
+		local flag = opts.Flag or opts.Title or "Textbox"
+		local defaultText = opts.Default or ""
+		ui.Flags[flag] = defaultText
+
+		local Container = Instance.new("Frame")
+		Container.Size = UDim2.new(1, 0, 0, 38)
+		Container.BackgroundTransparency = 1
+		Container.Parent = SecFrame
+
+		local Title = Instance.new("TextLabel")
+		Title.Size = UDim2.new(1, 0, 0, 15)
+		Title.BackgroundTransparency = 1
+		Title.Text = opts.Title or "textbox"
+		Title.TextColor3 = ui.Theme.TextInactive
+		Title.Font = ui.Theme.Font
+		Title.TextSize = 12
+		Title.TextXAlignment = Enum.TextXAlignment.Left
+		Title.Parent = Container
+
+		local InputFrame = Instance.new("Frame")
+		InputFrame.Size = UDim2.new(1, 0, 0, 20)
+		InputFrame.Position = UDim2.new(0, 0, 0, 17)
+		InputFrame.BackgroundColor3 = Color3.fromRGB(11, 11, 13)
+		InputFrame.Parent = Container
+		local stroke = ApplyStyle(InputFrame, 2, ui.Theme.Border)
+
+		local Box = Instance.new("TextBox")
+		Box.Size = UDim2.new(1, -12, 1, 0)
+		Box.Position = UDim2.new(0, 6, 0, 0)
+		Box.BackgroundTransparency = 1
+		Box.Text = defaultText
+		Box.PlaceholderText = opts.Placeholder or "type here..."
+		Box.PlaceholderColor3 = ui.Theme.TextDim
+		Box.TextColor3 = ui.Theme.TextActive
+		Box.Font = ui.Theme.Font
+		Box.TextSize = 12
+		Box.TextXAlignment = Enum.TextXAlignment.Left
+		Box.ClearTextOnFocus = opts.ClearOnFocus or false
+		Box.Parent = InputFrame
+
+		Box.Focused:Connect(function()
+			if stroke then stroke.Color = ui.Theme.Accent[1] end
+		end)
+
+		Box.FocusLost:Connect(function(enterPressed)
+			if stroke then stroke.Color = ui.Theme.Border end
+			ui.Flags[flag] = Box.Text
+			if opts.Callback then
+				opts.Callback(Box.Text, enterPressed)
+			end
+		end)
+
+		return Box
+	end
+
+	function SectionObj:Colorpicker(opts)
+		opts = NormalizeOpts(opts)
+		local cpFlag = opts.Flag or opts.Title or "Colorpicker"
+		local palette = {
+			opts.Color or ui.Theme.Accent[2],
+			ui.Theme.Accent[3],
+			ui.Theme.Accent[1],
+			ui.Theme.Accent[4],
+			Color3.fromRGB(255, 255, 255)
+		}
+		local idx = 1
+		ui.Flags[cpFlag] = palette[1]
+
+		local Row = Instance.new("Frame")
+		Row.Size = UDim2.new(1, 0, 0, 18)
+		Row.BackgroundTransparency = 1
+		Row.Parent = SecFrame
+
+		local Lbl = Instance.new("TextLabel")
+		Lbl.Size = UDim2.new(1, -30, 1, 0)
+		Lbl.BackgroundTransparency = 1
+		Lbl.Text = opts.Title or "colour"
+		Lbl.TextColor3 = ui.Theme.TextInactive
+		Lbl.Font = ui.Theme.Font
+		Lbl.TextSize = 13
+		Lbl.TextXAlignment = Enum.TextXAlignment.Left
+		Lbl.Parent = Row
+
+		local Swatch = Instance.new("TextButton")
+		Swatch.Size = UDim2.new(0, 18, 0, 10)
+		Swatch.Position = UDim2.new(1, -18, 0.5, -5)
+		Swatch.BackgroundColor3 = palette[1]
+		Swatch.Text = ""
+		Swatch.Parent = Row
+		ApplyStyle(Swatch, 2, ui.Theme.Border)
+
+		Swatch.MouseButton1Click:Connect(function()
+			idx = (idx % #palette) + 1
+			Swatch.BackgroundColor3 = palette[idx]
+			ui.Flags[cpFlag] = palette[idx]
+			if opts.Callback then
+				opts.Callback(palette[idx])
+			end
+		end)
+	end
+
+	function SectionObj:Dropdown(opts)
+		opts = NormalizeOpts(opts)
+		local flag = opts.Flag or opts.Title or "Dropdown"
+		local list = opts.List or {"Option 1"}
+		local idx = table.find(list, opts.Default) or 1
+		ui.Flags[flag] = list[idx]
+
+		local Container = Instance.new("Frame")
+		Container.Size = UDim2.new(1, 0, 0, 38)
+		Container.BackgroundTransparency = 1
+		Container.Parent = SecFrame
+
+		local Title = Instance.new("TextLabel")
+		Title.Size = UDim2.new(1, 0, 0, 15)
+		Title.BackgroundTransparency = 1
+		Title.Text = opts.Title or "dropdown"
+		Title.TextColor3 = ui.Theme.TextInactive
+		Title.Font = ui.Theme.Font
+		Title.TextSize = 12
+		Title.TextXAlignment = Enum.TextXAlignment.Left
+		Title.Parent = Container
+
+		local Box = Instance.new("TextButton")
+		Box.Size = UDim2.new(1, 0, 0, 20)
+		Box.Position = UDim2.new(0, 0, 0, 17)
+		Box.BackgroundColor3 = Color3.fromRGB(11, 11, 13)
+		Box.Text = ""
+		Box.AutoButtonColor = false
+		Box.Parent = Container
+		ApplyStyle(Box, 2, ui.Theme.Border)
+
+		local ValLabel = Instance.new("TextLabel")
+		ValLabel.Size = UDim2.new(1, -12, 1, 0)
+		ValLabel.Position = UDim2.new(0, 6, 0, 0)
+		ValLabel.BackgroundTransparency = 1
+		ValLabel.Text = tostring(list[idx])
+		ValLabel.TextColor3 = ui.Theme.TextInactive
+		ValLabel.Font = ui.Theme.Font
+		ValLabel.TextSize = 12
+		ValLabel.TextXAlignment = Enum.TextXAlignment.Left
+		ValLabel.Parent = Box
+
+		Box.MouseButton1Click:Connect(function()
+			idx = (idx % #list) + 1
+			local selected = list[idx]
+			ValLabel.Text = tostring(selected)
+			ui.Flags[flag] = selected
+			if opts.Callback then
+				opts.Callback(selected)
+			end
+		end)
+	end
+
+	function SectionObj:Slider(opts)
+		opts = NormalizeOpts(opts)
+		local flag = opts.Flag or opts.Title or "Slider"
+		local min = opts.Min or 0
+		local max = opts.Max or 100
+		local symbol = opts.Symbol or ""
+		local val = math.clamp(opts.Default or min, min, max)
+		ui.Flags[flag] = val
+
+		local Container = Instance.new("Frame")
+		Container.Size = UDim2.new(1, 0, 0, 30)
+		Container.BackgroundTransparency = 1
+		Container.Parent = SecFrame
+
+		local Title = Instance.new("TextLabel")
+		Title.Size = UDim2.new(1, 0, 0, 15)
+		Title.BackgroundTransparency = 1
+		Title.Text = opts.Title or "slider"
+		Title.TextColor3 = ui.Theme.TextInactive
+		Title.Font = ui.Theme.Font
+		Title.TextSize = 12
+		Title.TextXAlignment = Enum.TextXAlignment.Left
+		Title.Parent = Container
+
+		local Track = Instance.new("TextButton")
+		Track.Size = UDim2.new(1, 0, 0, 8)
+		Track.Position = UDim2.new(0, 0, 0, 19)
+		Track.BackgroundColor3 = Color3.fromRGB(10, 10, 12)
+		Track.Text = ""
+		Track.AutoButtonColor = false
+		Track.Parent = Container
+		ApplyStyle(Track, 2, ui.Theme.Border)
+
+		local Fill = Instance.new("Frame")
+		Fill.Size = UDim2.new((val - min) / (max - min), 0, 1, 0)
+		Fill.BackgroundColor3 = Color3.fromRGB(145, 150, 175)
+		Fill.BorderSizePixel = 0
+		Fill.Parent = Track
+		ApplyStyle(Fill, 2)
+
+		local ValText = Instance.new("TextLabel")
+		ValText.Size = UDim2.new(1, 0, 1, 0)
+		ValText.BackgroundTransparency = 1
+		ValText.Text = tostring(val) .. symbol
+		ValText.TextColor3 = ui.Theme.TextActive
+		ValText.Font = ui.Theme.Font
+		ValText.TextSize = 11
+		ValText.Parent = Track
+
+		local sliding = false
+		local function UpdateSlider(input)
+			local pct = math.clamp((input.Position.X - Track.AbsolutePosition.X) / Track.AbsoluteSize.X, 0, 1)
+			local raw = min + (max - min) * pct
+			local mult = 10 ^ (opts.Decimals or 0)
+			val = math.floor(raw * mult + 0.5) / mult
+			Fill.Size = UDim2.new(pct, 0, 1, 0)
+			ValText.Text = tostring(val) .. symbol
+			ui.Flags[flag] = val
+			if opts.Callback then
+				opts.Callback(val)
+			end
+		end
+
+		Track.InputBegan:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseButton1 then
+				sliding = true
+				UpdateSlider(input)
+			end
+		end)
+		UserInputService.InputEnded:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseButton1 then
+				sliding = false
+			end
+		end)
+		UserInputService.InputChanged:Connect(function(input)
+			if sliding and input.UserInputType == Enum.UserInputType.MouseMovement then
+				UpdateSlider(input)
+			end
+		end)
+	end
+
+	function SectionObj:Button(opts)
+		opts = NormalizeOpts(opts)
+		local Btn = Instance.new("TextButton")
+		Btn.Size = UDim2.new(1, 0, 0, 22)
+		Btn.BackgroundColor3 = ui.Theme.ElementBg
+		Btn.Text = opts.Title or "Button"
+		Btn.TextColor3 = ui.Theme.TextActive
+		Btn.Font = ui.Theme.Font
+		Btn.TextSize = 12
+		Btn.Parent = SecFrame
+		ApplyStyle(Btn, 2, ui.Theme.Border)
+
+		Btn.MouseButton1Click:Connect(function()
+			if opts.Callback then
+				opts.Callback()
+			end
+		end)
+	end
+
+	function SectionObj:Label(opts)
+		opts = NormalizeOpts(opts)
+		local baseFlag = opts.Flag or opts.Title or "Label"
+
+		local Row = Instance.new("Frame")
+		Row.Size = UDim2.new(1, 0, 0, 18)
+		Row.BackgroundTransparency = 1
+		Row.Parent = SecFrame
+
+		local Lbl = Instance.new("TextLabel")
+		Lbl.Size = UDim2.new(1, -60, 1, 0)
+		Lbl.BackgroundTransparency = 1
+		Lbl.Text = opts.Title or "Label"
+		Lbl.TextColor3 = opts.Color or ui.Theme.TextInactive
+		Lbl.Font = ui.Theme.Font
+		Lbl.TextSize = 13
+		Lbl.TextXAlignment = Enum.TextXAlignment.Left
+		Lbl.Parent = Row
+
+		local RightAddons = Instance.new("Frame")
+		RightAddons.Size = UDim2.new(0, 60, 1, 0)
+		RightAddons.Position = UDim2.new(1, -60, 0, 0)
+		RightAddons.BackgroundTransparency = 1
+		RightAddons.Parent = Row
+
+		local AddonLayout = Instance.new("UIListLayout")
+		AddonLayout.FillDirection = Enum.FillDirection.Horizontal
+		AddonLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+		AddonLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+		AddonLayout.Padding = UDim.new(0, 6)
+		AddonLayout.Parent = RightAddons
+
+		local LabelRet = {}
+
+		function LabelRet:Set(newText, newColor)
+			Lbl.Text = tostring(newText)
+			if newColor then
+				Lbl.TextColor3 = newColor
+			end
+		end
+
+		AttachRowAddons(LabelRet, RightAddons, baseFlag)
+
+		return LabelRet
+	end
+	SectionObj.Text = SectionObj.Label
+
+	return SectionObj
+end
+
+function ui.Window(title, size)
+	local WindowObj = {
+		Tabs = {},
+		ActiveTab = nil,
+		Visible = true
+	}
+	ui.CurrentWindow = WindowObj
+
+	local winSize = size or Vector2.new(530, 445)
+	local MainFrame = Instance.new("Frame")
+	MainFrame.Name = "MainWindow"
+	MainFrame.Size = UDim2.new(0, winSize.X, 0, winSize.Y)
+	MainFrame.Position = UDim2.new(0.5, -winSize.X / 2, 0.5, -winSize.Y / 2)
+	MainFrame.BackgroundColor3 = ui.Theme.Background
+	MainFrame.BorderSizePixel = 0
+	MainFrame.Parent = ScreenGui
+	ApplyStyle(MainFrame, 6, ui.Theme.Border)
+
+	UserInputService.InputBegan:Connect(function(input, gp)
+		if not gp and input.KeyCode == ui.ToggleKey then
+			WindowObj.Visible = not WindowObj.Visible
+			MainFrame.Visible = WindowObj.Visible
+		end
+	end)
+
+	local Header = Instance.new("Frame")
+	Header.Name = "Header"
+	Header.Size = UDim2.new(1, 0, 0, 32)
+	Header.BackgroundTransparency = 1
+	Header.Parent = MainFrame
+	MakeDraggable(Header, MainFrame)
+
+	local LogoBox = Instance.new("Frame")
+	LogoBox.Size = UDim2.new(0, 20, 0, 18)
+	LogoBox.Position = UDim2.new(0, 10, 0.5, -9)
+	LogoBox.BackgroundColor3 = Color3.fromRGB(18, 18, 22)
+	LogoBox.ClipsDescendants = true
+	LogoBox.Parent = Header
+	ApplyStyle(LogoBox, 3, ui.Theme.Border)
+
+	local logoAsset = GetTickrateLogo()
+	if logoAsset then
+		local LogoImg = Instance.new("ImageLabel")
+		LogoImg.Size = UDim2.new(1, 0, 1, 0)
+		LogoImg.BackgroundTransparency = 1
+		LogoImg.Image = logoAsset
+		LogoImg.ScaleType = Enum.ScaleType.Fit
+		LogoImg.Parent = LogoBox
+	else
+		local LogoText = Instance.new("TextLabel")
+		LogoText.Size = UDim2.new(1, 0, 1, 0)
+		LogoText.BackgroundTransparency = 1
+		LogoText.RichText = true
+		LogoText.Text = "<b><i>t<font color='#e65c9c'>r</font></i></b>"
+		LogoText.TextColor3 = ui.Theme.TextActive
+		LogoText.Font = ui.Theme.FontBold
+		LogoText.TextSize = 13
+		LogoText.Parent = LogoBox
+	end
+
+	local TitleLabel = Instance.new("TextLabel")
+	TitleLabel.Size = UDim2.new(0, 160, 1, 0)
+	TitleLabel.Position = UDim2.new(0, 36, 0, 0)
+	TitleLabel.BackgroundTransparency = 1
+	TitleLabel.RichText = true
+	local base, ext = string.match(title or "tickrate.wip", "^(.-)%.(.+)$")
+	if base and ext then
+		TitleLabel.Text = string.format("<font color='#9696a0'>%s.</font><b>%s</b>", base, ext)
+	else
+		TitleLabel.Text = title or "tickrate.wip"
+	end
+	TitleLabel.TextColor3 = ui.Theme.TextActive
+	TitleLabel.Font = ui.Theme.Font
+	TitleLabel.TextSize = 13
+	TitleLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TitleLabel.Parent = Header
+
+	local TopTabHolder = Instance.new("Frame")
+	TopTabHolder.Size = UDim2.new(0, 280, 1, 0)
+	TopTabHolder.Position = UDim2.new(1, -290, 0, 0)
+	TopTabHolder.BackgroundTransparency = 1
+	TopTabHolder.Parent = Header
+
+	local TopTabLayout = Instance.new("UIListLayout")
+	TopTabLayout.FillDirection = Enum.FillDirection.Horizontal
+	TopTabLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+	TopTabLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+	TopTabLayout.Padding = UDim.new(0, 14)
+	TopTabLayout.Parent = TopTabHolder
+
+	local Divider1 = Instance.new("Frame")
+	Divider1.Size = UDim2.new(1, 0, 0, 1)
+	Divider1.Position = UDim2.new(0, 0, 0, 32)
+	Divider1.BackgroundColor3 = ui.Theme.Border
+	Divider1.BorderSizePixel = 0
+	Divider1.Parent = MainFrame
+
+	local SubHeader = Instance.new("Frame")
+	SubHeader.Size = UDim2.new(1, -24, 0, 26)
+	SubHeader.Position = UDim2.new(0, 12, 0, 33)
+	SubHeader.BackgroundTransparency = 1
+	SubHeader.Parent = MainFrame
+
+	local SubTabLayout = Instance.new("UIListLayout")
+	SubTabLayout.FillDirection = Enum.FillDirection.Horizontal
+	SubTabLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+	SubTabLayout.Padding = UDim.new(0, 14)
+	SubTabLayout.Parent = SubHeader
+
+	local ContentContainer = Instance.new("Frame")
+	ContentContainer.Size = UDim2.new(1, -24, 1, -72)
+	ContentContainer.Position = UDim2.new(0, 12, 0, 62)
+	ContentContainer.BackgroundTransparency = 1
+	ContentContainer.Parent = MainFrame
+
+	local WatermarkFrame = Instance.new("Frame")
+	WatermarkFrame.Size = UDim2.new(0, 150, 0, 24)
+	WatermarkFrame.Position = UDim2.new(0, 15, 0, 15)
+	WatermarkFrame.BackgroundColor3 = ui.Theme.Background
+	WatermarkFrame.Visible = false
+	WatermarkFrame.Parent = ScreenGui
+	ApplyStyle(WatermarkFrame, 4, ui.Theme.Border)
+
+	local WatermarkLabel = Instance.new("TextLabel")
+	WatermarkLabel.Size = UDim2.new(1, -16, 1, 0)
+	WatermarkLabel.Position = UDim2.new(0, 8, 0, 0)
+	WatermarkLabel.BackgroundTransparency = 1
+	WatermarkLabel.TextColor3 = ui.Theme.TextActive
+	WatermarkLabel.Font = ui.Theme.Font
+	WatermarkLabel.TextSize = 12
+	WatermarkLabel.TextXAlignment = Enum.TextXAlignment.Left
+	WatermarkLabel.Parent = WatermarkFrame
+
+    WatermarkFrame.Name = "Watermark"
+
+        function WindowObj.Watermark(text)
+            if not text or text == "" or text == false then
+                WatermarkFrame.Visible = false
+                return
+            end
+            WatermarkLabel.Text = tostring(text)
+            WatermarkFrame.Size = UDim2.new(0, WatermarkLabel.TextBounds.X + 20, 0, 24)
+            WatermarkFrame.Visible = true
+        end
+
+	function WindowObj.SendNotification(notifType, text, duration)
+		local notif = Instance.new("Frame")
+		notif.Size = UDim2.new(1, 0, 0, 36)
+		notif.BackgroundColor3 = ui.Theme.Background
+		notif.Parent = NotifHolder
+		ApplyStyle(notif, 4, ui.Theme.Border)
+
+		local accentBar = Instance.new("Frame")
+		accentBar.Size = UDim2.new(0, 2, 1, 0)
+		accentBar.BorderSizePixel = 0
+		accentBar.BackgroundColor3 = (notifType == "Error" and ui.Theme.Accent[2])
+			or (notifType == "Warning" and ui.Theme.Accent[3])
+			or ui.Theme.Accent[1]
+		accentBar.Parent = notif
+
+		local lbl = Instance.new("TextLabel")
+		lbl.Size = UDim2.new(1, -16, 1, 0)
+		lbl.Position = UDim2.new(0, 10, 0, 0)
+		lbl.BackgroundTransparency = 1
+		lbl.Text = text
+		lbl.TextColor3 = ui.Theme.TextActive
+		lbl.Font = ui.Theme.Font
+		lbl.TextSize = 12
+		lbl.TextWrapped = true
+		lbl.TextXAlignment = Enum.TextXAlignment.Left
+		lbl.Parent = notif
+
+		task.delay(duration or 4, function()
+			if notif and notif.Parent then
+				notif:Destroy()
+			end
+		end)
+	end
+
+	function WindowObj.ToggleAnime() end
+
+	function WindowObj:SwitchTab(tabObj)
+		for _, t in ipairs(WindowObj.Tabs) do
+			t.Page.Visible = false
+			t.Button.TextColor3 = ui.Theme.TextInactive
+			t.Underline.Visible = false
+			for _, st in ipairs(t.SubTabs) do
+				st.Button.Visible = false
+			end
+		end
+		tabObj.Page.Visible = true
+		tabObj.Button.TextColor3 = ui.Theme.TextActive
+		tabObj.Underline.Visible = true
+		for _, st in ipairs(tabObj.SubTabs) do
+			st.Button.Visible = true
+		end
+		WindowObj.ActiveTab = tabObj
+		ui.CurrentTab = tabObj
+	end
+
+	function WindowObj:Tab(tabTitle, subTabsList)
+		local TabObj = {
+			SubTabs = {},
+			SubTabMap = {},
+			ActiveSubTab = nil
+		}
+
+		local TabBtn = Instance.new("TextButton")
+		TabBtn.Name = tabTitle
+		TabBtn.AutomaticSize = Enum.AutomaticSize.X
+		TabBtn.Size = UDim2.new(0, 0, 1, 0)
+		TabBtn.BackgroundTransparency = 1
+		TabBtn.Text = tabTitle
+		TabBtn.TextColor3 = ui.Theme.TextInactive
+		TabBtn.Font = ui.Theme.Font
+		TabBtn.TextSize = 13
+		TabBtn.Parent = TopTabHolder
+
+		local Underline = Instance.new("Frame")
+		Underline.Size = UDim2.new(1, 0, 0, 2)
+		Underline.Position = UDim2.new(0, 0, 1, -6)
+		Underline.BackgroundColor3 = ui.Theme.Accent[1]
+		Underline.BorderSizePixel = 0
+		Underline.Visible = false
+		Underline.Parent = TabBtn
+
+		local Page = Instance.new("Frame")
+		Page.Size = UDim2.new(1, 0, 1, 0)
+		Page.BackgroundTransparency = 1
+		Page.Visible = false
+		Page.Parent = ContentContainer
+
+		function TabObj:SwitchSubTab(subTabObj)
+			for _, st in ipairs(TabObj.SubTabs) do
+				st.SubPage.Visible = false
+				st.Button.TextColor3 = ui.Theme.TextInactive
+				st.Line.Visible = false
+			end
+			subTabObj.SubPage.Visible = true
+			subTabObj.Button.TextColor3 = ui.Theme.TextActive
+			subTabObj.Line.Visible = true
+			TabObj.ActiveSubTab = subTabObj
+			ui.CurrentSubTab = subTabObj
+		end
+
+		function TabObj:SubTab(subName)
+			local key = string.lower(subName)
+			if TabObj.SubTabMap[key] then
+				ui.CurrentSubTab = TabObj.SubTabMap[key]
+				return TabObj.SubTabMap[key]
+			end
+
+			local SubTabObj = {}
+
+			local SubBtn = Instance.new("TextButton")
+			SubBtn.AutomaticSize = Enum.AutomaticSize.X
+			SubBtn.Size = UDim2.new(0, 0, 1, 0)
+			SubBtn.BackgroundTransparency = 1
+			SubBtn.Text = subName
+			SubBtn.TextColor3 = ui.Theme.TextInactive
+			SubBtn.Font = ui.Theme.Font
+			SubBtn.TextSize = 13
+			SubBtn.Visible = (WindowObj.ActiveTab == TabObj)
+			SubBtn.Parent = SubHeader
+
+			local SubLine = Instance.new("Frame")
+			SubLine.Size = UDim2.new(1, 0, 0, 2)
+			SubLine.Position = UDim2.new(0, 0, 1, -2)
+			SubLine.BackgroundColor3 = ui.Theme.Accent[1]
+			SubLine.BorderSizePixel = 0
+			SubLine.Visible = false
+			SubLine.Parent = SubBtn
+
+			local SubPage = Instance.new("Frame")
+			SubPage.Name = subName .. "_SubPage"
+			SubPage.Size = UDim2.new(1, 0, 1, 0)
+			SubPage.BackgroundTransparency = 1
+			SubPage.Visible = false
+			SubPage.Parent = Page
+
+			local LeftCol = Instance.new("ScrollingFrame")
+			LeftCol.Size = UDim2.new(0.5, -6, 1, 0)
+			LeftCol.BackgroundTransparency = 1
+			LeftCol.BorderSizePixel = 0
+			LeftCol.ScrollBarThickness = 0
+			LeftCol.AutomaticCanvasSize = Enum.AutomaticSize.Y
+			LeftCol.CanvasSize = UDim2.new(0, 0, 0, 0)
+			LeftCol.Parent = SubPage
+
+			local LeftLayout = Instance.new("UIListLayout")
+			LeftLayout.SortOrder = Enum.SortOrder.LayoutOrder
+			LeftLayout.Padding = UDim.new(0, 10)
+			LeftLayout.Parent = LeftCol
+
+			local RightCol = Instance.new("ScrollingFrame")
+			RightCol.Size = UDim2.new(0.5, -6, 1, 0)
+			RightCol.Position = UDim2.new(0.5, 6, 0, 0)
+			RightCol.BackgroundTransparency = 1
+			RightCol.BorderSizePixel = 0
+			RightCol.ScrollBarThickness = 0
+			RightCol.AutomaticCanvasSize = Enum.AutomaticSize.Y
+			RightCol.CanvasSize = UDim2.new(0, 0, 0, 0)
+			RightCol.Parent = SubPage
+
+			local RightLayout = Instance.new("UIListLayout")
+			RightLayout.SortOrder = Enum.SortOrder.LayoutOrder
+			RightLayout.Padding = UDim.new(0, 10)
+			RightLayout.Parent = RightCol
+
+			SubTabObj.Button = SubBtn
+			SubTabObj.Line = SubLine
+			SubTabObj.SubPage = SubPage
+
+			function SubTabObj:Section(secTitle, side)
+				local col = (string.lower(tostring(side)) == "right") and RightCol or LeftCol
+				local sec = CreateSectionInColumn(col, secTitle)
+				ui.CurrentSection = sec
+				return sec
+			end
+
+			SubBtn.MouseButton1Click:Connect(function()
+				TabObj:SwitchSubTab(SubTabObj)
+			end)
+
+			table.insert(TabObj.SubTabs, SubTabObj)
+			TabObj.SubTabMap[key] = SubTabObj
+
+			if #TabObj.SubTabs == 1 then
+				TabObj:SwitchSubTab(SubTabObj)
+			end
+
+			return SubTabObj
+		end
+
+		local subList = subTabsList or (#WindowObj.Tabs == 0 and {"players", "world"} or {tabTitle})
+		for _, subName in ipairs(subList) do
+			TabObj:SubTab(subName)
+		end
+
+		TabObj.Button = TabBtn
+		TabObj.Underline = Underline
+		TabObj.Page = Page
+
+		TabBtn.MouseButton1Click:Connect(function()
+			WindowObj:SwitchTab(TabObj)
+		end)
+
+		function TabObj:Section(secTitle, side, subTabName)
+			local targetSub = subTabName and TabObj:SubTab(subTabName) or TabObj.SubTabs[1]
+			local sec = targetSub:Section(secTitle, side)
+			ui.CurrentSection = sec
+			return sec
+		end
+
+		table.insert(WindowObj.Tabs, TabObj)
+		if #WindowObj.Tabs == 1 then
+			WindowObj:SwitchTab(TabObj)
+		end
+		ui.CurrentTab = TabObj
+		ui.CurrentSubTab = TabObj.SubTabs[1]
+		return TabObj
+	end
+
+	function WindowObj:AddSettingsTab()
+		local ConfigTab = WindowObj:Tab("config", {"configs"})
+		local ConfigSec = ConfigTab:Section("configuration", "Left")
+		ConfigSec:Button({
+			Title = "print all flags to console",
+			Callback = function()
+				for k, v in pairs(ui.Flags) do
+					print(k, "=", tostring(v))
+				end
+			end
+		})
+	end
+
+	return WindowObj
+end
+
+local function EnsureActiveSection()
+	if not ui.CurrentWindow then
+		ui.create("tickrate.wip")
+	end
+	if not ui.CurrentTab then
+		ui.tab("visuals", {"players", "world"})
+	end
+	if not ui.CurrentSection then
+		ui.section("main", "Left")
+	end
+	return ui.CurrentSection
+end
+
+function ui.create(title, size)
+    local mp3 = "i-rot-che.mp3"
+    local mp3url = "https://raw.githubusercontent.com/sh5sui/tickrate.wip/main/i-rot-che.mp3"
+    local jaydesmp3 = "who-can-i-trust-jaydes.mp3"
+    local jaydesmp3url = "https://raw.githubusercontent.com/sh5sui/tickrate.wip/main/who-can-i-trust-jaydes.mp3"
+	local cartiermp3 = "dusk-till-dawn.mp3"
+	local cartiermp3url = "https://raw.githubusercontent.com/sh5sui/tickrate.wip/main/dusk-till-dawn.mp3"
+
+    if isfile and writefile and not isfile(mp3) then
+        pcall(function ()
+                writefile(mp3, game:HttpGet(mp3url))
+        end)
+    end
+
+    if isfile and writefile and not isfile(jaydesmp3) then
+        pcall(function()
+                writefile(jaydesmp3, game:HttpGet(jaydesmp3url))
+        end)
+    end
+
+    if isfile and writefile and not isfile(cartiermp3) then
+        pcall(function ()
+                writefile(mp3, game:HttpGet(cartiermp3url))
+        end)
+    end
+
+    local music = Instance.new("Sound")
+    music.Name = "tickrate.cc"
+    music.Volume = 1
+    music.Looped = false
+    music.Parent = soundservice
+
+    local choice = math.random(1, 3)
+
+    if getAsset and isfile and isfile(mp3) and isfile(jaydesmp3) and isfile(cartiermp3) then
+        if choice == 1 then
+            music.SoundId = getAsset(mp3)
+        end
+        if choice == 2 then
+            music.SoundId=getAsset(jaydesmp3)
+        end
+		if choice == 3 then
+			music.SoundId=getAsset(cartiermp3)
+		end
+    end
+
+    music:Play()
+    ui.intro(5)
+	return ui.Window(title or "tickrate.wip", size or Vector2.new(530, 445))
+end
+
+function ui.watermark(text)
+	if ui.CurrentWindow then
+		ui.CurrentWindow.Watermark(text)
+	end
+end
+
+function ui.notify(notifType, text, duration)
+	if ui.CurrentWindow then
+		ui.CurrentWindow.SendNotification(notifType, text, duration)
+	end
+end
+
+function ui.tab(title, subTabs)
+	if not ui.CurrentWindow then ui.create() end
+	return ui.CurrentWindow:Tab(title, subTabs)
+end
+
+function ui.subtab(subName)
+	if not ui.CurrentTab then ui.tab("visuals") end
+	return ui.CurrentTab:SubTab(subName)
+end
+
+function ui.section(title, side, subTabName)
+	if not ui.CurrentTab then ui.tab("visuals") end
+	local targetTab = ui.CurrentTab
+
+	if subTabName and ui.CurrentWindow then
+		local key = string.lower(subTabName)
+		for _, t in ipairs(ui.CurrentWindow.Tabs) do
+			if t.SubTabMap and t.SubTabMap[key] then
+				targetTab = t
+				break
+			end
+		end
+	end
+
+	return targetTab:Section(title, side, subTabName)
+end
+
+function ui.toggle(opts)
+	return EnsureActiveSection():Toggle(opts)
+end
+
+function ui.keybind(opts)
+	return EnsureActiveSection():Keybind(opts)
+end
+
+function ui.bind(opts)
+	return EnsureActiveSection():Bind(opts)
+end
+
+function ui.textbox(opts)
+	return EnsureActiveSection():Textbox(opts)
+end
+
+function ui.slider(opts)
+	return EnsureActiveSection():Slider(opts)
+end
+
+function ui.dropdown(opts)
+	return EnsureActiveSection():Dropdown(opts)
+end
+
+function ui.colorpicker(opts)
+	return EnsureActiveSection():Colorpicker(opts)
+end
+
+function ui.button(opts)
+	return EnsureActiveSection():Button(opts)
+end
+
+function ui.label(opts)
+	return EnsureActiveSection():Label(opts)
+end
+
+ui.text = ui.label
+
+if getgenv then
+	getgenv().Library = ui
+	getgenv().ui = ui
+end
+
+return ui
